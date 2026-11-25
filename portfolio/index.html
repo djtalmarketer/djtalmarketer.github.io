@@ -17,8 +17,10 @@
   --bg:#120e18; --bg2:#17121f; --card:rgba(255,255,255,.04); --card2:rgba(255,255,255,.07);
   --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.15);
   --text:#fbf8ff; --muted:#a59cb3; --faint:#6d6479;
-  --coral:#ff7a59; --pink:#ec4899; --violet:#8b5cf6; --teal:#2dd4bf;
-  --grad:linear-gradient(95deg,var(--coral),var(--pink) 55%,var(--violet));
+  --coral:#ff7a59; --pink:#3b82f6; --violet:#8b5cf6; --teal:#7dd3fc;
+  --sky:#93c5fd; --royal:#2563eb; --navy:#1e40af;
+  --grad:linear-gradient(95deg,#bfdbfe,var(--sky) 30%,#3b82f6 70%,#4f6cf7);
+  --gradbtn:linear-gradient(95deg,#3b82f6,var(--royal) 55%,var(--navy));
   --sans:"Inter",system-ui,-apple-system,sans-serif;
   --r:20px; --max:1180px;
 }
@@ -52,7 +54,7 @@ section{padding:110px 0}
 .links a:hover{color:var(--text);background:var(--card2)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:16px 24px;border-radius:999px;border:1px solid var(--line2);transition:.25s;white-space:nowrap}
 .btn:hover{background:var(--card2);border-color:rgba(255,255,255,.3)}
-.btn.primary{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 10px 30px -10px rgba(236,72,153,.7)}
+.btn.primary{background:var(--gradbtn);border-color:transparent;color:#fff;box-shadow:0 10px 30px -10px rgba(37,99,235,.8)}
 .btn.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
 .nav .btn{padding:11px 16px;font-size:11px}
 
@@ -68,7 +70,7 @@ section{padding:110px 0}
 .hero .lede{margin-bottom:32px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .photo{position:relative}
-.photo:before{content:"";position:absolute;inset:8% 4% 0;border-radius:28px;background:var(--grad);opacity:.35;filter:blur(40px)}
+.photo:before{content:"";position:absolute;inset:8% 4% 0;border-radius:28px;background:var(--gradbtn);opacity:.4;filter:blur(40px)}
 .photo-in{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line2);background:var(--bg2)}
 .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
 .badge{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;background:rgba(18,14,24,.82);backdrop-filter:blur(10px);border:1px solid var(--line2);padding:10px 14px;border-radius:14px}
@@ -107,8 +109,8 @@ section{padding:110px 0}
 
 /* results */
 .res-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:48px}
-.big{grid-column:span 5;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;border-color:rgba(236,72,153,.35)}
-.big:before{content:"";position:absolute;inset:auto -20% -40% -20%;height:80%;background:var(--grad);opacity:.22;filter:blur(50px)}
+.big{grid-column:span 5;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;border-color:rgba(59,130,246,.35)}
+.big:before{content:"";position:absolute;inset:auto -20% -40% -20%;height:80%;background:var(--gradbtn);opacity:.3;filter:blur(50px)}
 .big>*{position:relative}
 .big .v{font:800 clamp(64px,8vw,104px)/1 var(--sans);letter-spacing:-.05em;margin:30px 0 12px}
 .big p{color:#d8d0e4}
@@ -116,7 +118,7 @@ section{padding:110px 0}
 .tile .v{font:800 38px/1.05 var(--sans);letter-spacing:-.04em;margin-bottom:8px}
 .tile .v small{font-size:22px;color:var(--muted)}
 .tile p{color:var(--muted);font-size:14px}
-.tag{display:inline-block;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffd0e4;background:rgba(236,72,153,.12);border:1px solid rgba(236,72,153,.3);padding:7px 10px;border-radius:999px}
+.tag{display:inline-block;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#cfe0ff;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.3);padding:7px 10px;border-radius:999px}
 .bars,.split{grid-column:span 6}
 .bars h3,.split h3{font-size:22px;letter-spacing:-.02em;margin:16px 0 22px}
 .bar{margin-bottom:18px}
@@ -134,15 +136,15 @@ section{padding:110px 0}
 /* journey */
 .journey{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:48px}
 .step{position:relative;padding:28px 28px 26px;overflow:hidden;transition:border-color .25s,transform .25s}
-.step:hover{border-color:rgba(236,72,153,.4);transform:translateY(-3px)}
+.step:hover{border-color:rgba(59,130,246,.4);transform:translateY(-3px)}
 .step .no{position:absolute;right:20px;top:10px;font:800 72px/1 var(--sans);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12)}
 .step .when{font:700 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
 .step h3{font-size:22px;letter-spacing:-.02em;margin:12px 0 4px;max-width:80%}
 .step .co{color:var(--muted);font-size:14.5px;margin-bottom:14px}
 .step p{color:#d8d0e4;font-size:15px}
 .step .pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
-.step .pills span{font-size:12px;font-weight:500;padding:6px 11px;border-radius:999px;background:rgba(236,72,153,.12);color:#ffd0e4}
-.step.now{grid-column:span 2;border-color:rgba(236,72,153,.3);background:linear-gradient(120deg,rgba(255,122,89,.08),rgba(139,92,246,.08))}
+.step .pills span{font-size:12px;font-weight:500;padding:6px 11px;border-radius:999px;background:rgba(59,130,246,.12);color:#cfe0ff}
+.step.now{grid-column:span 2;border-color:rgba(59,130,246,.3);background:linear-gradient(120deg,rgba(37,99,235,.12),rgba(30,64,175,.06))}
 
 /* pipeline */
 .pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:48px;position:relative}
@@ -153,19 +155,19 @@ section{padding:110px 0}
 .pipe h3{font-size:17px;letter-spacing:-.02em;margin-bottom:8px}
 .pipe p{color:var(--muted);font-size:13.5px;line-height:1.55}
 .pipe .card:not(:last-child):after{content:"→";position:absolute;right:-13px;top:36px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--bg);border:1px solid var(--line2);z-index:1;color:var(--pink)}
-.pipe .card:last-child{border-color:rgba(236,72,153,.4);background:linear-gradient(160deg,rgba(236,72,153,.14),var(--card))}
+.pipe .card:last-child{border-color:rgba(59,130,246,.4);background:linear-gradient(160deg,rgba(59,130,246,.14),var(--card))}
 
 /* landing pages */
 .lp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .chip{font:600 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:12px 16px;border-radius:999px;border:1px solid var(--line2);background:none;color:var(--muted);cursor:pointer;transition:.2s}
 .chip:hover{color:var(--text)}
-.chip[aria-pressed="true"]{background:var(--grad);border-color:transparent;color:#fff}
+.chip[aria-pressed="true"]{background:var(--gradbtn);border-color:transparent;color:#fff}
 .client{display:flex;flex-wrap:wrap;gap:10px 28px;margin:34px 0 22px;padding:18px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card);font-size:14px;color:var(--muted)}
 .client b{color:var(--text);font-weight:600}
 .lp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .lp{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:border-color .25s,transform .25s}
-.lp:hover{border-color:rgba(236,72,153,.45);transform:translateY(-3px)}
+.lp:hover{border-color:rgba(59,130,246,.45);transform:translateY(-3px)}
 .lp[hidden]{display:none}
 .shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:#1d1726;border-bottom:1px solid var(--line)}
 .shot .d{width:100%;height:100%;object-fit:cover;object-position:top}
@@ -205,6 +207,79 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--faint);font-s
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer a:hover{color:var(--text)}
 
+
+/* logo band */
+.logos{padding:48px 0 44px;border-bottom:1px solid var(--line)}
+.logos .label{display:flex;justify-content:center;margin-bottom:28px}
+.logo-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:26px 44px}
+.logo-row img{height:30px;width:auto;max-width:140px;object-fit:contain;filter:brightness(0) invert(1);opacity:.7;transition:opacity .2s}
+.logo-row img:hover{opacity:1}
+.logo-row img.t{height:44px}
+/* award photo */
+.award{margin-top:28px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);position:relative}
+.award img{width:100%;aspect-ratio:3/2;object-fit:cover;cursor:zoom-in}
+.award figcaption{position:absolute;left:12px;right:12px;bottom:12px;font-size:13px;background:rgba(18,14,24,.82);backdrop-filter:blur(10px);border:1px solid var(--line2);padding:9px 13px;border-radius:12px}
+.award figcaption b{font-weight:600}
+/* turnaround */
+.turn{grid-column:span 12;display:grid;grid-template-columns:1.5fr 1fr;padding:0;overflow:hidden;border-color:rgba(59,130,246,.3)}
+.turn .txt{padding:30px}
+.turn .txt>p{color:var(--muted);max-width:560px}
+.turn .ph img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:center 20%;cursor:zoom-in}
+.ba{display:flex;align-items:center;gap:16px;margin:20px 0 6px;flex-wrap:wrap}
+.ba b{font:800 clamp(48px,6.4vw,80px)/1 var(--sans);letter-spacing:-.05em}
+.ba .from{color:var(--faint)}
+.ba i{font-style:normal;font-size:28px;color:var(--pink)}
+.ba-l{font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.mini div{background:var(--card2);border-radius:12px;padding:12px 14px}
+.mini b{display:block;font:800 22px var(--sans);letter-spacing:-.03em}
+.mini span{font-size:12.5px;color:var(--muted)}
+/* case studies */
+.cs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.cs{display:flex;flex-direction:column;padding:0;overflow:hidden;transition:border-color .25s,transform .25s}
+.cs:hover{border-color:rgba(59,130,246,.4);transform:translateY(-3px)}
+.cs[hidden]{display:none}
+.cs-imgs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;aspect-ratio:4/3;background:#1d1726;overflow:hidden}
+.cs-imgs img{width:100%;height:100%;object-fit:cover;object-position:top;cursor:zoom-in}
+.cs-imgs.fit img{object-fit:contain;background:#fff}
+.cs-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cs h3{font-size:20px;letter-spacing:-.02em}
+.cs p{color:var(--muted);font-size:14px;line-height:1.55}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:6px}
+.kpis div{background:var(--card2);border-radius:12px;padding:10px 12px}
+.kpis b{display:block;font:800 18px/1.2 var(--sans);letter-spacing:-.02em}
+.kpis span{font-size:12px;color:var(--muted);line-height:1.35;display:block}
+.deals-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:56px 0 14px}
+.deals-h h3{font-size:24px;letter-spacing:-.02em}
+.deals-h span{color:var(--muted);font-size:14px}
+.deals{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.deals img{border-radius:12px;aspect-ratio:4/5;object-fit:cover;width:100%;cursor:zoom-in;border:1px solid var(--line);transition:transform .2s}
+.deals img:hover{transform:scale(1.03)}
+/* figure gallery */
+.wide{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.fig{padding:0;overflow:hidden;margin:0}
+.fig img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;cursor:zoom-in;background:#fff}
+.fig figcaption{padding:16px 18px;font-size:14px;color:var(--muted);line-height:1.5}
+.fig figcaption b{display:block;color:var(--text);font-weight:600;margin-bottom:3px}
+.sub{font-size:24px;letter-spacing:-.02em;margin:56px 0 4px}
+/* tool logos */
+.tool-logos{display:grid;grid-template-columns:repeat(9,1fr);gap:10px;margin-top:14px}
+.tool-logos span{background:#fff;border-radius:14px;height:62px;display:grid;place-items:center;padding:10px 12px}
+.tool-logos img{max-height:32px;max-width:100%;object-fit:contain}
+/* community */
+.comm{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px;margin-top:48px}
+.comm figure{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);margin:0}
+.comm img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .4s}
+.comm figure:hover img{transform:scale(1.04)}
+.comm .w2{grid-column:span 2}.comm .h2{grid-row:span 2}
+.comm figcaption{position:absolute;left:10px;bottom:10px;right:10px;font-size:12.5px;font-weight:500;background:rgba(18,14,24,.8);padding:7px 11px;border-radius:10px;backdrop-filter:blur(8px)}
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto;overflow:visible}
+dialog.lb::backdrop{background:rgba(8,6,12,.9);backdrop-filter:blur(6px)}
+dialog.lb img{max-width:94vw;max-height:84vh;border-radius:14px;object-fit:contain;margin:0 auto;background:#fff}
+dialog.lb p{color:#fff;text-align:center;font-size:14px;margin-top:12px}
+dialog.lb button{position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(18,14,24,.8);color:#fff;font-size:20px;cursor:pointer}
+
 /* responsive */
 @media (max-width:1060px){
   .links{display:none}
@@ -215,6 +290,12 @@ footer a:hover{color:var(--text)}
   .lp-grid{grid-template-columns:1fr 1fr}
   .kit{grid-template-columns:1fr 1fr}
   .pipe{grid-template-columns:1fr 1fr}
+  .cs-grid,.wide{grid-template-columns:1fr 1fr}
+  .turn{grid-template-columns:1fr}
+  .turn .ph{order:-1}.turn .ph img{min-height:0;aspect-ratio:16/9}
+  .deals{grid-template-columns:repeat(4,1fr)}
+  .tool-logos{grid-template-columns:repeat(6,1fr)}
+  .comm{grid-template-columns:repeat(3,1fr)}
   .pipe .card:not(:last-child):after{display:none}
 }
 @media (max-width:640px){
@@ -222,7 +303,11 @@ footer a:hover{color:var(--text)}
   section{padding:80px 0}
   .hero{padding:110px 0 56px}
   .hero h1{font-size:clamp(46px,14vw,64px)}
-  .keys,.why,.tiles,.lp-grid,.kit,.two,.journey,.pipe{grid-template-columns:1fr}
+  .keys,.why,.tiles,.lp-grid,.kit,.two,.journey,.pipe,.cs-grid,.wide{grid-template-columns:1fr}
+  .mini{grid-template-columns:1fr 1fr}
+  .tool-logos{grid-template-columns:repeat(3,1fr)}
+  .comm{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .logo-row{gap:20px 30px}.logo-row img{height:24px}.logo-row img.t{height:36px}
   .step.now{grid-column:auto}
   .cta .btn{flex:1 1 100%}
   .funnel div{font-size:9px;letter-spacing:.06em}
@@ -238,17 +323,18 @@ footer a:hover{color:var(--text)}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a59"/><stop offset=".55" stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#4f6cf7"/></linearGradient></defs></svg>
 
 <header class="nav">
   <div class="nav-in">
     <a href="#top" class="mark" aria-label="Dennis Joseph, back to top">DENNIS.J</a>
     <nav class="links" aria-label="Sections">
-      <a href="#about">About</a>
       <a href="#results">Results</a>
-      <a href="#journey">Journey</a>
-      <a href="#landing-pages">Landing pages</a>
+      <a href="#case-studies">Case studies</a>
+      <a href="#journey">Career</a>
+      <a href="#landing-pages">Work</a>
       <a href="#toolkit">Toolkit</a>
+      <a href="#community">Community</a>
     </nav>
     <a class="btn primary" href="#contact">Say hi</a>
   </div>
@@ -299,6 +385,26 @@ footer a:hover{color:var(--text)}
   </div>
 </div>
 
+<!-- LOGOS -->
+<div class="logos">
+  <div class="wrap">
+    <span class="label">Brands &amp; business units I've marketed</span>
+    <div class="logo-row">
+      <img src="img/deck/bu-driven-forbes.png" alt="Driven Forbes Global Properties" loading="lazy">
+      <img src="img/deck/bu-driven-abudhabi.png" alt="Driven Properties Abu Dhabi" loading="lazy">
+      <img src="img/deck/bu-driven-japan.png" alt="Driven Properties Japan" loading="lazy">
+      <img src="img/deck/bu-driven-china.png" alt="Driven Properties China" loading="lazy">
+      <img src="img/deck/bu-driven-espana.png" alt="Driven España" loading="lazy">
+      <img src="img/deck/bu-cbb.png" alt="CBB by Driven Properties" loading="lazy">
+      <img src="img/deck/bu-refine.png" alt="Refine" loading="lazy">
+      <img src="img/deck/bu-govconnect.png" alt="GovConnect" loading="lazy">
+      <img class="t" src="img/deck/bu-aqardubai.png" alt="Aqar Dubai" loading="lazy">
+      <img src="img/deck/bu-betterhomes.png" alt="Betterhomes" loading="lazy">
+      <img src="img/deck/bu-kestates.png" alt="K Estates" loading="lazy">
+    </div>
+  </div>
+</div>
+
 <!-- 01 ABOUT -->
 <section id="about">
   <div class="wrap about">
@@ -308,6 +414,7 @@ footer a:hover{color:var(--text)}
       <p>A cheap cost per lead means little if sales can't close the leads. I set campaign targets on <strong>qualified pipeline</strong>, and I build the tracking that lets the ad platform, the CRM and the sales team agree on one number.</p>
       <p>Over ten years I've run paid media across Google, Meta, TikTok, Snapchat, LinkedIn and X for brokerages, developers and international offices in the UAE, Europe and Asia.</p>
       <div class="chips"><span>Luxury real estate</span><span>Off-plan launches</span><span>Secondary market</span><span>Investment migration</span><span>International markets</span></div>
+      <figure class="award"><img src="img/deck/award-employee-month.jpg" alt="Receiving the Employee of the Month award at Driven Forbes Global Properties" loading="lazy" data-cap="Employee of the Month, Driven Forbes Global Properties, September 2025"><figcaption><b>Employee of the Month</b> · Driven Forbes Global Properties, Sep 2025</figcaption></figure>
     </div>
     <div class="why">
       <div class="card"><i class="grad">01</i><h3>Multi-platform paid media</h3><p>Six ad platforms, ten business verticals, run on lead-quality targets.</p></div>
@@ -326,6 +433,20 @@ footer a:hover{color:var(--text)}
     <p class="lede">Selected results from my last two roles. Every figure is as stated in my CV, taken from each employer's CRM and ad platform reporting.</p>
 
     <div class="res-grid">
+      <div class="card turn">
+        <div class="txt">
+          <span class="tag">Driven Properties · H1 2026 performance report</span>
+          <div class="ba"><b class="from">0.15x</b><i>→</i><b class="grad">4.85x</b></div>
+          <div class="ba-l">Blended ROI, H1 2025 vs H1 2026</div>
+          <p>Contributed to Driven's H1 2026 performance marketing turnaround while overall marketing spend fell by about 63% year on year. In June 2026 alone: AED 909K commission from AED 176K spend and 13 closed deals at an AED 132 CPL.</p>
+          <div class="mini">
+            <div><b>AED 4.56M</b><span>Commission generated</span></div>
+            <div><b>55</b><span>Closed deals</span></div>
+            <div><b>7.57x</b><span>ROI on Driven-funded media</span></div>
+          </div>
+        </div>
+        <div class="ph"><img src="img/deck/at-driven.jpg" alt="Dennis at the Driven Forbes Global Properties office" loading="lazy" data-cap="Driven Forbes Global Properties, Dubai"></div>
+      </div>
       <div class="card big">
         <div><span class="tag">Driven Forbes Global Properties · 2025 – 2026</span></div>
         <div>
@@ -363,10 +484,42 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 
-<!-- 03 JOURNEY -->
+<!-- 03 CASE STUDIES -->
+<section id="case-studies">
+  <div class="wrap">
+    <div class="lp-head">
+      <div>
+        <span class="label"><b>03</b> · Case studies</span>
+        <h2>Campaigns, start to finish.</h2>
+        <p class="lede">Selected campaigns with the creative that ran and the numbers that came back from the CRM. Click any image to enlarge it.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter case studies" id="cs-filters">
+        <button class="chip" data-f="all" aria-pressed="true">All</button>
+        <button class="chip" data-f="driven" aria-pressed="false">Driven</button>
+        <button class="chip" data-f="bh" aria-pressed="false">Betterhomes</button>
+        <button class="chip" data-f="event" aria-pressed="false">Events &amp; international</button>
+      </div>
+    </div>
+    <div class="cs-grid" id="cs-grid"></div>
+
+    <div class="deals-h"><h3>Closed deals from my campaigns</h3><span>Deal announcements for sales that came from campaign leads</span></div>
+    <div class="deals">
+      <img src="img/deck/deal-1.jpg" alt="Sold announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+      <img src="img/deck/deal-2.jpg" alt="Rented announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+      <img src="img/deck/deal-3.jpg" alt="Sold announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+      <img src="img/deck/deal-4.jpg" alt="Just sold announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+      <img src="img/deck/deal-5.jpg" alt="Sold announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+      <img src="img/deck/deal-6.jpg" alt="Rented announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+      <img src="img/deck/deal-7.jpg" alt="Sold announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+      <img src="img/deck/deal-8.jpg" alt="Sold announcement" loading="lazy" data-cap="Closed deal from campaign leads">
+    </div>
+  </div>
+</section>
+
+<!-- 04 JOURNEY -->
 <section id="journey">
   <div class="wrap">
-    <span class="label"><b>03</b> · Career</span>
+    <span class="label"><b>04</b> · Career</span>
     <h2>My marketing journey.</h2>
     <div class="journey">
       <article class="card step now">
@@ -413,7 +566,7 @@ footer a:hover{color:var(--text)}
 <!-- 04 PIPELINE -->
 <section id="pipeline">
   <div class="wrap">
-    <span class="label"><b>04</b> · How I work</span>
+    <span class="label"><b>05</b> · How I work</span>
     <h2>How a click becomes a closed deal.</h2>
     <p class="lede">The lead pipeline I build and run for real estate campaigns, from the first ad to the signed deal.</p>
     <div class="pipe">
@@ -431,7 +584,7 @@ footer a:hover{color:var(--text)}
   <div class="wrap">
     <div class="lp-head">
       <div>
-        <span class="label"><b>05</b> · Landing pages</span>
+        <span class="label"><b>06</b> · Landing pages &amp; creative</span>
         <h2>Pages behind my campaigns.</h2>
         <p class="lede">Live landing pages for paid campaigns, each written for one market and one action. Open any of them to see the full page.</p>
       </div>
@@ -449,13 +602,20 @@ footer a:hover{color:var(--text)}
     </div>
     <div class="lp-grid" id="lp-grid"></div>
     <p class="note">Screenshots taken 25 November 2026 at 1440px desktop and 390px phone width. Pages are owned by the client.</p>
+
+    <h3 class="sub">More creative work</h3>
+    <div class="wide">
+      <figure class="card fig"><img src="img/deck/lp-betterhomes-pages.jpg" alt="Betterhomes website and landing pages" loading="lazy" data-cap="Betterhomes website and landing pages"><figcaption><b>Betterhomes landing pages</b>Website and campaign pages for bhomes.com.</figcaption></figure>
+      <figure class="card fig"><img src="img/deck/social-posts.jpg" alt="Betterhomes social media posts" loading="lazy" data-cap="Betterhomes social media posts"><figcaption><b>Social media posts</b>Reels and stories for Betterhomes' organic channels.</figcaption></figure>
+      <figure class="card fig"><img src="img/deck/cs-brand-videos.jpg" alt="Betterhomes brand awareness video ads" loading="lazy" data-cap="Betterhomes brand awareness video campaign"><figcaption><b>Brand awareness videos</b>YouTube and social video series for Betterhomes.</figcaption></figure>
+    </div>
   </div>
 </section>
 
 <!-- 06 TOOLKIT -->
 <section id="toolkit">
   <div class="wrap">
-    <span class="label"><b>06</b> · Toolkit</span>
+    <span class="label"><b>07</b> · Toolkit &amp; reporting</span>
     <h2>What I work with.</h2>
     <div class="kit">
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Paid platforms</h3><ul><li>Google Ads &amp; DV360</li><li>Meta Ads Manager</li><li>TikTok &amp; Snapchat Ads</li><li>LinkedIn &amp; X Ads</li><li>Microsoft Advertising</li><li>Apple Search Ads</li></ul></div>
@@ -463,6 +623,34 @@ footer a:hover{color:var(--text)}
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M17 11l2 2 4-4"/></svg></div><h3>CRM &amp; messaging</h3><ul><li>HubSpot &amp; Salesforce</li><li>Zoho &amp; Bitrix24</li><li>PropCRM</li><li>WhatsApp &amp; SMS</li><li>Email automation</li><li>Zapier</li></ul></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></div><h3>AI &amp; automation</h3><ul><li>ChatGPT</li><li>Claude</li><li>Google Gemini</li><li>Prompt engineering</li><li>AI dashboards</li><li>Workflow automation</li></ul></div>
     </div>
+    <div class="tool-logos" aria-label="Tools I've used">
+      <span><img src="img/deck/t-googleads.png" alt="Google Ads" loading="lazy"></span>
+      <span><img src="img/deck/t-meta.png" alt="Meta" loading="lazy"></span>
+      <span><img src="img/deck/t-facebook.png" alt="Facebook Ads" loading="lazy"></span>
+      <span><img src="img/deck/t-instagram.png" alt="Instagram Ads" loading="lazy"></span>
+      <span><img src="img/deck/t-tiktok.png" alt="TikTok Ads" loading="lazy"></span>
+      <span><img src="img/deck/t-snapchat.png" alt="Snapchat Ads" loading="lazy"></span>
+      <span><img src="img/deck/t-linkedin.png" alt="LinkedIn Ads" loading="lazy"></span>
+      <span><img src="img/deck/t-hubspot.png" alt="HubSpot" loading="lazy"></span>
+      <span><img src="img/deck/t-salesforce.png" alt="Salesforce" loading="lazy"></span>
+      <span><img src="img/deck/t-bitrix24.png" alt="Bitrix24" loading="lazy"></span>
+      <span><img src="img/deck/t-propcrm.png" alt="PropCRM" loading="lazy"></span>
+      <span><img src="img/deck/t-mycrm.png" alt="myCRM" loading="lazy"></span>
+      <span><img src="img/deck/t-hootsuite.png" alt="Hootsuite" loading="lazy"></span>
+      <span><img src="img/deck/t-sproutsocial.png" alt="Sprout Social" loading="lazy"></span>
+      <span><img src="img/deck/t-buffer.png" alt="Buffer" loading="lazy"></span>
+      <span><img src="img/deck/t-brandwatch.png" alt="Brandwatch" loading="lazy"></span>
+      <span><img src="img/deck/t-tweetdeck.png" alt="TweetDeck" loading="lazy"></span>
+      <span><img src="img/deck/bu-aqardubai.png" alt="Aqar Dubai" loading="lazy"></span>
+    </div>
+
+    <h3 class="sub">Dashboards I built</h3>
+    <div class="wide">
+      <figure class="card fig"><img src="img/deck/dash-campaign-overview.jpg" alt="Power BI campaign performance dashboard" loading="lazy" data-cap="Power BI campaign performance dashboard"><figcaption><b>Campaign performance (Power BI)</b>One view of spend, leads, CPL, lead quality, contact time, deals, commission and ROI across channels.</figcaption></figure>
+      <figure class="card fig"><img src="img/deck/dash-sentiment.jpg" alt="Campaign sentiment analysis dashboard" loading="lazy" data-cap="Campaign sentiment analysis dashboard"><figcaption><b>Campaign sentiment analysis</b>Sales feedback per lead (positive, neutral, negative, junk, unreachable) tied back to each campaign.</figcaption></figure>
+      <figure class="card fig"><img src="img/deck/dash-monthly-recap.jpg" alt="Monthly marketing recap dashboard" loading="lazy" data-cap="Monthly marketing recap"><figcaption><b>Monthly recap</b>Spend, CTR, leads, CPL, qualified leads, closed deals, commission and ROI by month.</figcaption></figure>
+    </div>
+
     <div class="two">
       <div class="card list">
         <span class="tag">Certifications</span>
@@ -485,10 +673,28 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 
-<!-- 07 CONTACT -->
+<!-- 08 COMMUNITY -->
+<section id="community">
+  <div class="wrap">
+    <span class="label"><b>08</b> · Community</span>
+    <h2>Learning with the platforms.</h2>
+    <p class="lede">Meta and Google partner communities, summits and real estate marketing groups I take part in.</p>
+    <div class="comm">
+      <figure class="h2"><img src="img/deck/ev-meta-1.jpg" alt="At Meta's Dubai office" loading="lazy" data-cap="Growth Account Managers, Meta community"><figcaption>Meta community</figcaption></figure>
+      <figure class="w2"><img src="img/deck/ev-google-community.jpg" alt="Google Digital Marketeers community group photo" loading="lazy" data-cap="Google Digital Marketeers tech community"><figcaption>Google Digital Marketeers</figcaption></figure>
+      <figure class="h2"><img src="img/deck/ev-google-ai-summit.jpg" alt="At the Google AI Advance Summit" loading="lazy" data-cap="Google AI Advance Summit"><figcaption>Google AI Advance Summit</figcaption></figure>
+      <figure><img src="img/deck/ev-instagram.jpg" alt="At Meta with the Instagram logo" loading="lazy" data-cap="Meta Growth Account Managers"><figcaption>Meta Growth AMs</figcaption></figure>
+      <figure><img src="img/deck/ev-google-1.jpg" alt="With Google's growth account manager" loading="lazy" data-cap="With Google growth account manager"><figcaption>Google growth AMs</figcaption></figure>
+      <figure class="w2"><img src="img/deck/ev-marketeers-summit.jpg" alt="The Marketeers Summit, August 2024" loading="lazy" data-cap="The Marketeers Summit, August 2024"><figcaption>The Marketeers Summit 2024</figcaption></figure>
+      <figure class="w2"><img src="img/deck/ev-leaders-group.jpg" alt="Real estate marketeers, The Leader's Group" loading="lazy" data-cap="Real Estate Marketeers, The Leader's Group"><figcaption>Real Estate Marketeers</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 09 CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
-    <span class="label"><b>07</b> · Say hi</span>
+    <span class="label"><b>09</b> · Say hi</span>
     <h2>Let's grow your <span class="grad">pipeline.</span></h2>
     <p class="lede">Based in Dubai. Happy to walk through any campaign or landing page on this page.</p>
     <div class="cta">
@@ -500,6 +706,8 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 </main>
+
+<dialog class="lb" id="lb" aria-label="Image preview"><button type="button" aria-label="Close" onclick="this.closest('dialog').close()">×</button><img alt=""><p></p></dialog>
 
 <footer><div class="wrap"><span>© 2026 Dennis Joseph Bug-os</span><a href="../">← Main site</a></div></footer>
 
@@ -554,11 +762,82 @@ grid.innerHTML = PAGES.map(p => `
     </div>
   </article>`).join("");
 
-document.querySelectorAll(".chip").forEach(btn => btn.addEventListener("click", () => {
-  document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b === btn));
-  const f = btn.dataset.f;
-  grid.querySelectorAll(".lp").forEach(c => c.hidden = f !== "all" && c.dataset.f !== f);
-}));
+// Case studies: add a new object here to add a card. Figures are from the 2026 portfolio deck.
+const CASES = [
+  { f:"driven", brand:"Driven Properties Abu Dhabi", title:"Mamsha Gardens", imgs:["cs-mamsha-1","cs-mamsha-2"],
+    text:"Off-plan launch with 20 ad creative variations in an A/B testing plan. Leads also cross-sold into other projects.",
+    kpis:[["1,619","Leads generated"],["13","Deals closed"],["AED 1.26M","Commission"],["6.34x","ROI"]] },
+  { f:"driven", brand:"Driven Off-plan HQ · Exclusive", title:"Canal Front Residences", imgs:["cs-canal-1","cs-canal-2"],
+    text:"AI-assisted workflows to scale content production, with a 58% qualification rate held through the campaign.",
+    kpis:[["1,132","Leads at AED 140 CPL"],["AED 230","Cost per qualified lead"],["6","Deals closed"],["AED 665K","Commission"]] },
+  { f:"driven", brand:"Driven Properties", title:"City Walk Crestlane", imgs:["cs-crestlane-1","cs-crestlane-2"],
+    text:"Ten creative variations tested, with a 71% qualification rate held across the campaign.",
+    kpis:[["269","Leads at AED 186 CPL"],["71%","Qualification rate"],["AED 216K","Commission"],["4.34x","ROI"]] },
+  { f:"driven", brand:"Driven Properties · Google Ads", title:"DIFC campaign", imgs:["cs-difc-stats"], fit:true,
+    text:"One qualified lead turned into 3 DIFC listings and an AED 703.7K rental transaction.",
+    kpis:[["AED 16.2K","Ad spend"],["65","Conversions at AED 249"],["AED 109.2K","Gross commission"],["6.75x","ROAS"]] },
+  { f:"event", brand:"Driven Properties · Roadshow", title:"Japan roadshow", imgs:["cs-japan-1","cs-japan-2"],
+    text:"Paid campaign filling a Tokyo investor event. 67% of registrants attended and 12% of attendees booked.",
+    kpis:[["157","Leads, AED 56.4K spend"],["50","Attendees of 75 registered"],["6","Property bookings"],["AED 8.8M","Booked value"]] },
+  { f:"event", brand:"Driven Properties · Event", title:"Women investment panel", imgs:["cs-women-panel"],
+    text:"Lead generation for Driven's panel 'Building the Future of Female Wealth' in Downtown Dubai.",
+    kpis:[["297","Leads"],["AED 18.47","Cost per lead"],["142K","Impressions"],["AED 5.5K","Ad spend"]] },
+  { f:"event", brand:"Driven España · UK market", title:"Marbella villas", imgs:["cs-spain-1","cs-spain-2"],
+    text:"UK-targeted Meta campaign for ultra-luxury villas in Marbella. 80% of leads came from the UK.",
+    kpis:[["38","Completed registrations"],["6","Qualified leads"],["€99.43","Blended CPL"],["1","Property viewing"]] },
+  { f:"bh", brand:"Betterhomes · Exclusive project", title:"California Village", imgs:["cs-california-1","cs-california-2","cs-california-3"],
+    text:"Full-funnel launch across phases 1–3: 50+ static and 20+ video creatives, 30+ search ads, and English and Arabic landing pages.",
+    kpis:[["240","Units sold"],["AED 750M+","Development sales value"],["2,601+","Meta leads at AED 200"],["1,500+","Google Ads conversions"]] },
+  { f:"bh", brand:"Betterhomes × Emaar", title:"Emaar Open House", imgs:["cs-emaar-1","cs-emaar-2"],
+    text:"Aggressive performance strategy for an exclusive open house, kept cost-efficient end to end.",
+    kpis:[["285","Leads at AED 280 CPL"],["3","Deals closed"],["AED 394K","Revenue"],["4.94x","ROAS"]] },
+  { f:"bh", brand:"Betterhomes · Emaar", title:"Clearpoint by Emaar", imgs:["cs-clearpoint-1","cs-clearpoint-2"],
+    text:"Lead generation for a waterfront development, from qualified demand to measurable sales.",
+    kpis:[["514","Leads at AED 326 CPL"],["5","Deals closed"],["AED 414K","Revenue"],["2.47x","ROAS"]] },
+  { f:"bh", brand:"Betterhomes", title:"Nad Al Sheba Gardens", imgs:["cs-nadalsheba-1","cs-nadalsheba-2"],
+    text:"Bilingual campaign for freehold villas and townhouses, with the strongest ROAS of the Betterhomes launches.",
+    kpis:[["266","Leads at AED 214 CPL"],["2","Deals closed"],["AED 337K","Revenue"],["5.91x","ROAS"]] },
+  { f:"bh", brand:"Betterhomes · Google Search", title:"Seller & landlord listings", imgs:["cs-listing-1","cs-listing-2","cs-listing-3"],
+    text:"English and Arabic search campaigns bringing owners who want to list their property with Betterhomes.",
+    kpis:[["952","Owner leads"],["42","Properties listed"],["4.41%","Lead-to-listing rate"],["AED 3,713","Cost per listing"]] },
+  { f:"other", brand:"K Estates · SMS", title:"Bayn by ORA", imgs:["cs-bayn-sms"],
+    text:"Segmented SMS by property type, budget and buyer interest, with lead routing and agent follow-up.",
+    kpis:[["AED 5.31M","Closed transaction"],["60/40","Payment-plan offer"]] }
+];
+const csGrid = document.getElementById("cs-grid");
+csGrid.innerHTML = CASES.map(c => `
+  <article class="card cs" data-f="${c.f}">
+    <div class="cs-imgs${c.fit ? " fit" : ""}">${c.imgs.map((m,i) => `<img src="img/deck/${m}.jpg" alt="${esc(c.title)} campaign creative ${i+1}" loading="lazy" data-cap="${esc(c.title)} · ${esc(c.brand)}">`).join("")}</div>
+    <div class="cs-body">
+      <span class="tag" style="align-self:flex-start">${esc(c.brand)}</span>
+      <h3>${esc(c.title)}</h3>
+      <p>${esc(c.text)}</p>
+      <div class="kpis">${c.kpis.map(k => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("")}</div>
+    </div>
+  </article>`).join("");
+
+// Filters (landing pages and case studies)
+function wireFilters(group, items){
+  group.querySelectorAll(".chip").forEach(btn => btn.addEventListener("click", () => {
+    group.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b === btn));
+    const f = btn.dataset.f;
+    items().forEach(c => c.hidden = f !== "all" && c.dataset.f !== f);
+  }));
+}
+wireFilters(document.querySelector("#landing-pages .filters"), () => grid.querySelectorAll(".lp"));
+wireFilters(document.getElementById("cs-filters"), () => csGrid.querySelectorAll(".cs"));
+
+// Lightbox for any image with data-cap
+const lb = document.getElementById("lb");
+document.addEventListener("click", e => {
+  const im = e.target.closest("img[data-cap]");
+  if (!im || !lb.showModal) return;
+  lb.querySelector("img").src = im.currentSrc || im.src;
+  lb.querySelector("img").alt = im.alt;
+  lb.querySelector("p").textContent = im.dataset.cap;
+  lb.showModal();
+});
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
 </script>
 </body>
 </html>
