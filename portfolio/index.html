@@ -72,7 +72,7 @@ section{padding:110px 0}
 .photo{position:relative}
 .photo:before{content:"";position:absolute;inset:8% 4% 0;border-radius:28px;background:var(--gradbtn);opacity:.4;filter:blur(40px)}
 .photo-in{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line2);background:var(--bg2)}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 12%}
 .badge{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;background:rgba(18,14,24,.82);backdrop-filter:blur(10px);border:1px solid var(--line2);padding:10px 14px;border-radius:14px}
 .badge b{font-weight:600}
 .badge span{color:var(--muted)}
@@ -144,7 +144,9 @@ section{padding:110px 0}
 .step p{color:#d8d0e4;font-size:15px}
 .step .pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .step .pills span{font-size:12px;font-weight:500;padding:6px 11px;border-radius:999px;background:rgba(59,130,246,.12);color:#cfe0ff}
-.step.now{grid-column:span 2;border-color:rgba(59,130,246,.3);background:linear-gradient(120deg,rgba(37,99,235,.12),rgba(30,64,175,.06))}
+.step.now{grid-column:span 2;border-color:rgba(59,130,246,.3);background:linear-gradient(120deg,rgba(37,99,235,.12),rgba(30,64,175,.06));padding-right:calc(28% + 28px);min-height:300px}
+.now-ph{position:absolute;right:0;top:0;bottom:0;width:28%;height:100%;object-fit:cover;object-position:center 12%;cursor:zoom-in;border-left:1px solid var(--line)}
+.step.now .no{right:calc(28% + 20px)}
 
 /* pipeline */
 .pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:48px;position:relative}
@@ -200,6 +202,7 @@ section{padding:110px 0}
 .contact{text-align:center;padding:120px 0 130px}
 .contact h2{font-size:clamp(40px,7vw,88px);font-weight:800;letter-spacing:-.045em;max-width:none;margin:18px auto 20px;line-height:.98}
 .contact .lede{margin:0 auto 36px}
+.hello{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center;margin:0 auto 26px;border:2px solid rgba(147,197,253,.5);box-shadow:0 0 0 6px rgba(59,130,246,.12),0 16px 40px -12px rgba(37,99,235,.6)}
 .contact .cta{justify-content:center}
 .contact .mail{display:block;margin-top:26px;color:var(--muted);font-size:15px}
 .contact .mail:hover{color:var(--text)}
@@ -224,7 +227,7 @@ footer a:hover{color:var(--text)}
 .turn{grid-column:span 12;display:grid;grid-template-columns:1.5fr 1fr;padding:0;overflow:hidden;border-color:rgba(59,130,246,.3)}
 .turn .txt{padding:30px}
 .turn .txt>p{color:var(--muted);max-width:560px}
-.turn .ph img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:center 20%;cursor:zoom-in}
+.turn .ph img{width:100%;height:100%;min-height:300px;max-height:520px;object-fit:cover;object-position:center 30%;cursor:zoom-in}
 .ba{display:flex;align-items:center;gap:16px;margin:20px 0 6px;flex-wrap:wrap}
 .ba b{font:800 clamp(48px,6.4vw,80px)/1 var(--sans);letter-spacing:-.05em}
 .ba .from{color:var(--faint)}
@@ -308,7 +311,9 @@ dialog.lb button{position:fixed;top:16px;right:16px;width:44px;height:44px;borde
   .tool-logos{grid-template-columns:repeat(3,1fr)}
   .comm{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
   .logo-row{gap:20px 30px}.logo-row img{height:24px}.logo-row img.t{height:36px}
-  .step.now{grid-column:auto}
+  .step.now{grid-column:auto;padding-right:28px;padding-top:0;min-height:0}
+  .now-ph{position:static;width:calc(100% + 56px);margin:0 -28px 22px;height:260px;border-left:0;border-bottom:1px solid var(--line)}
+  .step.now .no{right:20px;top:280px}
   .cta .btn{flex:1 1 100%}
   .funnel div{font-size:9px;letter-spacing:.06em}
   .split .row b{font-size:21px}
@@ -359,7 +364,7 @@ dialog.lb button{position:fixed;top:16px;right:16px;width:44px;height:44px;borde
       </div>
       <div class="photo">
         <div class="photo-in">
-          <img src="../profile.jpeg" alt="Portrait of Dennis Joseph Bug-os" width="400" height="500">
+          <img src="img/me/hero.jpg" alt="Portrait of Dennis Joseph Bug-os at Driven Forbes Global Properties" width="400" height="500">
           <div class="badge"><b>Driven Forbes Global Properties</b><span>Head of Digital</span></div>
         </div>
       </div>
@@ -445,7 +450,7 @@ dialog.lb button{position:fixed;top:16px;right:16px;width:44px;height:44px;borde
             <div><b>7.57x</b><span>ROI on Driven-funded media</span></div>
           </div>
         </div>
-        <div class="ph"><img src="img/deck/at-driven.jpg" alt="Dennis at the Driven Forbes Global Properties office" loading="lazy" data-cap="Driven Forbes Global Properties, Dubai"></div>
+        <div class="ph"><img src="img/me/driven-sign.jpg" alt="Dennis at the Driven Forbes Global Properties office" loading="lazy" data-cap="Driven Forbes Global Properties, Dubai"></div>
       </div>
       <div class="card big">
         <div><span class="tag">Driven Forbes Global Properties · 2025 – 2026</span></div>
@@ -523,6 +528,7 @@ dialog.lb button{position:fixed;top:16px;right:16px;width:44px;height:44px;borde
     <h2>My marketing journey.</h2>
     <div class="journey">
       <article class="card step now">
+        <img class="now-ph" src="img/me/gptw.jpg" alt="Dennis at the Driven Properties awards wall" loading="lazy" data-cap="Driven Forbes Global Properties, Dubai">
         <span class="no">01</span>
         <span class="when">Jun 2025 — Now</span>
         <h3>Head of Digital &amp; Performance Marketing</h3>
@@ -694,6 +700,7 @@ dialog.lb button{position:fixed;top:16px;right:16px;width:44px;height:44px;borde
 <!-- 09 CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
+    <img class="hello" src="img/me/reception.jpg" alt="Dennis at the Driven reception" loading="lazy">
     <span class="label"><b>09</b> · Say hi</span>
     <h2>Let's grow your <span class="grad">pipeline.</span></h2>
     <p class="lede">Based in Dubai. Happy to walk through any campaign or landing page on this page.</p>
