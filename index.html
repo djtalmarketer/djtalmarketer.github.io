@@ -3,196 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About · Dennis Joseph</title>
-<meta name="description" content="Dennis Joseph Bug-os, Head of Digital & Performance Marketing in Dubai: career, recognition and the tools behind the work.">
+<title>Work · Dennis Joseph</title>
+<meta name="description" content="Selected performance marketing work by Dennis Joseph Bug-os: real estate launches, roadshows and landing pages across the UAE, Europe and Asia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F5F5F5; --ink:#1D1D1F; --muted:#6E6E73; --line:rgba(0,0,0,.07); --accent:#1D1D1F;
-  --r:22px; --pad:clamp(16px,3.2vw,32px);
-  --glass:linear-gradient(140deg,rgba(255,255,255,.78),rgba(255,255,255,.42));
-  --glass-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -12px 28px -20px rgba(0,0,0,.22),0 24px 60px -34px rgba(0,0,0,.38),0 2px 8px -3px rgba(0,0,0,.06);
+  --bg:#F5F5F5; --ink:#1D1D1F; --muted:#6E6E73; --line:#E3E3E3; --field:#EBEBEB; --card:#FFFFFF;
+  --accent:#1D1D1F; --deep:#1D1D1F;
+  --r:12px; --pad:clamp(16px,3.2vw,32px);
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-weight:500;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 
-/* Ambient shapes the glass refracts */
-.ambient{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.ambient i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:drift 26s ease-in-out infinite alternate}
-.ambient i:nth-child(1){width:42vw;height:42vw;left:-12vw;top:30vh;background:radial-gradient(circle at 30% 30%,#3A3A3C,#000 70%);opacity:.22}
-.ambient i:nth-child(2){width:36vw;height:36vw;right:-10vw;top:60vh;background:radial-gradient(circle,#8E8E93,#3A3A3C 70%);opacity:.28;animation-duration:32s}
-.ambient i:nth-child(3){width:30vw;height:30vw;left:40vw;top:110vh;background:radial-gradient(circle,#D1D1D6,#8E8E93 70%);opacity:.5;animation-duration:38s}
-@keyframes drift{to{transform:translate(6vw,-8vh) scale(1.12)}}
-@media (prefers-reduced-motion:reduce){.ambient i{animation:none}}
-
-/* Liquid glass surface */
-.glass{position:relative;isolation:isolate;background:var(--glass);border-radius:var(--r);box-shadow:var(--glass-shadow);
-  -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}
-.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
-  background:linear-gradient(155deg,rgba(255,255,255,1),rgba(255,255,255,.15) 38%,rgba(0,0,0,.07) 62%,rgba(255,255,255,.75));
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
-.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
-  background:radial-gradient(320px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.75),transparent 60%);mix-blend-mode:soft-light}
-.glass:hover::after{opacity:1}
-
-/* Nav: floating glass bar */
-.nav{position:sticky;top:10px;z-index:30;padding:0 10px}
-.nav-in{max-width:1424px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;border-radius:18px}
-.mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:-.01em}
+/* Nav: floating glass bar (matches About page) */
+.nav{position:sticky;top:10px;z-index:20;padding:0 10px}
+.nav-in{position:relative;max-width:1424px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;border-radius:18px;
+  background:linear-gradient(140deg,rgba(255,255,255,.78),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 1px rgba(255,255,255,.6),0 18px 44px -30px rgba(0,0,0,.4),0 2px 8px -3px rgba(0,0,0,.06)}
+.mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:-.01em;color:var(--accent)}
 .mark i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#000,#3A3A3C 55%,#AEAEB2);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
 .links{display:flex;gap:4px;font-weight:600;font-size:13px;letter-spacing:.03em}
 .links a{padding:8px 14px;border-radius:12px;transition:background .25s}
 .links a:hover{background:rgba(255,255,255,.7)}
 .links a[aria-current]{background:#1D1D1F;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
 
-/* Banner: Apple-style light panel, black → gray type (matches the contact heading) */
+/* Hero */
 .hero{padding:12px 8px 8px;max-width:1440px;margin:0 auto}
-.banner{position:relative;overflow:hidden;border-radius:28px;padding:clamp(36px,6vw,80px) clamp(24px,6vw,96px);background:#EDEDF0;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(0,0,0,.03)}
-.banner::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(40% 70% at 100% 0%,rgba(255,255,255,.7),transparent 70%)}
-.sel{position:relative;display:inline-flex;align-items:center;gap:14px;height:44px;padding:0 18px 0 20px;border-radius:999px;border:1px solid #86868B;font-size:clamp(17px,1.6vw,21px);font-weight:700;color:#1D1D1F;letter-spacing:-.01em}
-.sel .dot{width:8px;height:8px;border-radius:50%;background:#30D158;box-shadow:0 0 0 3px rgba(48,209,88,.2)}
-.grad{background:linear-gradient(95deg,#000,#48484A 55%,#8E8E93);-webkit-background-clip:text;background-clip:text;color:transparent}
-.banner h1{position:relative;font-weight:800;font-size:clamp(52px,8.6vw,112px);letter-spacing:-.045em;line-height:.95;margin:clamp(22px,3vw,34px) 0 clamp(14px,2vw,22px);padding-bottom:.06em;width:fit-content}
-.role-line{position:relative;font-weight:700;font-size:clamp(20px,2.4vw,32px);letter-spacing:-.025em;color:#1D1D1F}
-.typing{position:relative;display:block;min-height:1.5em;line-height:1.45;margin-top:clamp(8px,1.2vw,14px);font-weight:500;font-size:clamp(17px,1.8vw,24px);letter-spacing:-.01em;color:#6E6E73}
-.caret{display:inline-block;vertical-align:-.15em;width:2px;height:1.1em;margin-left:3px;background:#1D1D1F;border-radius:1px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
+.banner{position:relative;overflow:hidden;border-radius:var(--r);height:clamp(220px,38vw,420px);display:flex;align-items:flex-end;
+  background:
+    radial-gradient(60% 90% at 92% 8%, rgba(242,242,247,.9) 0%, rgba(174,174,178,.5) 30%, transparent 62%),
+    radial-gradient(55% 80% at 100% 100%, rgba(72,72,74,.9) 0%, transparent 70%),
+    radial-gradient(70% 120% at 58% 50%, rgba(58,58,60,.75) 0%, transparent 70%),
+    linear-gradient(100deg, #000 0%, #0A0A0B 20%, #1C1C1E 42%, #3A3A3C 64%, #8E8E93 84%, #D1D1D6 100%);}
+.banner::before{content:"";position:absolute;inset:-20%;
+  background:linear-gradient(118deg, transparent 38%, rgba(255,255,255,.22) 50%, rgba(255,255,255,0) 58%),
+             linear-gradient(118deg, transparent 56%, rgba(0,0,0,.4) 64%, transparent 74%);
+  filter:blur(18px);animation:sweep 14s ease-in-out infinite alternate}
+.banner::after{content:"";position:absolute;inset:0;opacity:.32;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes sweep{from{transform:translateX(-4%)}to{transform:translateX(6%)}}
+@media (prefers-reduced-motion:reduce){.banner::before{animation:none}}
+.banner h1{position:relative;z-index:1;color:#fff;font-weight:800;font-size:clamp(56px,9vw,112px);letter-spacing:-.045em;line-height:.9;padding:0 clamp(20px,4vw,40px) clamp(24px,4vw,44px)}
+.banner p{position:absolute;z-index:1;right:clamp(20px,4vw,40px);bottom:clamp(26px,4vw,46px);max-width:300px;color:rgba(255,255,255,.88);font-size:14px;line-height:1.5;text-align:right}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
 
-/* Layout */
+/* Work list */
 .wrap{max-width:1440px;margin:0 auto;padding:0 var(--pad)}
-.main{display:grid;grid-template-columns:minmax(280px,360px) 1fr;gap:clamp(20px,3vw,40px);padding-top:clamp(40px,6vw,80px);align-items:start}
+.all{padding:clamp(56px,8vw,96px) 0 24px}
+.all h2{font-weight:800;font-size:clamp(26px,3vw,32px);letter-spacing:-.025em}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.filters label{display:block;font-size:12px;font-weight:600;color:#3A3A3C;margin-bottom:8px}
+.field{position:relative}
+.field select,.field input{width:100%;appearance:none;-webkit-appearance:none;border:1px solid transparent;background:var(--field);border-radius:8px;height:40px;padding:0 12px;font:500 13px Manrope,sans-serif;color:var(--ink);transition:border-color .2s,background .2s}
+.field select:hover,.field input:hover{background:#E5E5E5}
+.field select:focus,.field input:focus{outline:none;border-color:var(--accent);background:#fff}
+.field svg{position:absolute;top:50%;transform:translateY(-50%);pointer-events:none;color:#86868B}
+.field .chev{right:12px}
+.field .mag{left:12px}
+.field input{padding-left:34px}
+.count{margin-top:14px;font-size:13px;color:var(--muted)}
 
-/* Profile card */
-.profile{padding:14px;display:flex;flex-direction:column;gap:14px}
-.photo{border-radius:16px;overflow:hidden;aspect-ratio:16/11;background:#1C1C1E;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 14%}
-.intro{padding:4px 8px 0;font-weight:700;font-size:17px;line-height:1.45;letter-spacing:-.01em}
-.intro span{color:#8E8E93}
-.bio{padding:0 8px;font-size:13px;line-height:1.65;color:var(--muted)}
-.facts{display:flex;flex-direction:column;gap:6px}
-.fact{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;font-size:13px;
-  background:rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(0,0,0,.035)}
-.fact span{color:var(--muted)}
-.fact b{font-weight:700;text-align:right}
-
-/* Profile stays put while the right column scrolls (like the reference). If it is taller than the screen,
-   JS lowers its stick point so it scrolls until its bottom is visible, then holds. */
-@media (min-width:901px){.profile{position:sticky;top:var(--stick,88px)}}
-
-/* Stats */
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.stat{padding:20px 20px 22px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
-.stat .top{display:flex;justify-content:space-between;align-items:flex-start}
-.stat b{font-weight:800;font-size:clamp(34px,3.6vw,48px);letter-spacing:-.04em;line-height:1}
-.stat small{font-size:12px;color:var(--muted);font-weight:600}
-.stat p{font-weight:700;font-size:15px;margin-top:22px;letter-spacing:-.01em}
-
-/* Experience */
-.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:clamp(48px,6vw,72px) 0 18px}
-.sec-h h2{font-weight:800;font-size:clamp(26px,3.2vw,40px);letter-spacing:-.035em}
-.sec-h span{font-weight:700;font-size:14px;color:var(--muted)}
-.roles{display:flex;flex-direction:column;gap:14px}
-.role{padding:clamp(20px,2.6vw,28px)}
-.role-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.role h3{font-weight:800;font-size:clamp(19px,1.8vw,22px);letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
-.role h4{font-weight:700;font-size:14px;margin-top:4px}
-.live{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1D1D1F;padding:4px 9px;border-radius:999px;background:rgba(48,209,88,.14)}
-.live::before{content:"";width:6px;height:6px;border-radius:50%;background:#30D158;animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 5px rgba(48,209,88,0)}0%{box-shadow:0 0 0 0 rgba(48,209,88,.5)}}
-.when{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
-.when .d{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-.pill{display:inline-block;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(255,255,255,.7);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(0,0,0,.05),0 4px 12px -8px rgba(0,0,0,.3)}
-.award{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:600;color:#fff;background:linear-gradient(135deg,#1C1C1E,#48484A);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
-.role .desc{margin-top:16px;font-size:15px;line-height:1.65;color:#3A3A3C;max-width:720px}
-.role ul{list-style:none;padding:0;margin-top:14px;max-width:720px}
-.role li{padding:12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
-
-/* Recommendations */
-.recs{columns:2;column-gap:14px}
-.rec{break-inside:avoid;margin-bottom:14px;padding:clamp(22px,2.6vw,30px)}
-.rec-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.rec h3{font-weight:700;font-size:18px;letter-spacing:-.015em}
-.rec .t{font-size:13px;color:#3A3A3C;margin-top:6px;line-height:1.6}
-.avatar{flex:none;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:19px;letter-spacing:.02em;color:#fff;
-  background:linear-gradient(140deg,#000,#48484A 60%,#8E8E93);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 22px -12px rgba(0,0,0,.55)}
-.rec blockquote{margin:18px 0 0;font-size:15px;line-height:1.7;color:#1D1D1F}
-
-/* Recognition */
-.full{padding-top:clamp(64px,9vw,110px)}
-.full .sec-h{margin-top:0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.list{padding:clamp(20px,2.6vw,28px)}
-.list h3{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.row{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-size:14px;font-weight:600;line-height:1.45}
-.row:first-of-type{border-top:0}
-.row span{color:var(--muted);font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
-
-/* Community */
-.lede{color:var(--muted);font-size:15px;line-height:1.6;max-width:560px;margin:-6px 0 20px}
-.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.strip figure{padding:8px;margin:0}
-.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:15px}
-.strip figcaption{font-size:12px;font-weight:600;padding:10px 6px 4px}
-
-/* Stack */
-.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.tool{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px}
-.tool .logo{flex:none;width:56px;height:56px;border-radius:14px;display:grid;place-items:center;padding:4px;background:#fff;box-shadow:inset 0 0 0 1px rgba(0,0,0,.05),0 6px 16px -10px rgba(0,0,0,.35)}
-.tool .logo img{width:100%;height:100%;object-fit:contain}
-.tool b{display:block;font-weight:700;font-size:14px}
-.tool span{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.4}
-.also{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,64px) 16px;padding:clamp(28px,4vw,44px) 0 clamp(64px,9vw,120px)}
+.item{display:flex;flex-direction:column;gap:14px;cursor:pointer;text-align:left;background:none;border:0;padding:0;font:inherit;color:inherit}
+.item[hidden]{display:none}
+.item h3{font-weight:700;font-size:clamp(17px,1.6vw,20px);letter-spacing:-.015em}
+.media{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:1.45;isolation:isolate}
+.media::before{content:"";position:absolute;inset:0;z-index:-1;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.media.t-black::before{background:radial-gradient(80% 90% at 85% 0%,rgba(142,142,147,.45),transparent 60%),linear-gradient(140deg,#000 0%,#111113 55%,#2C2C2E 100%)}
+.media.t-graphite::before{background:radial-gradient(70% 80% at 10% 100%,rgba(0,0,0,.7),transparent 60%),linear-gradient(135deg,#1C1C1E 0%,#3A3A3C 50%,#8E8E93 100%)}
+.media.t-silver::before{background:radial-gradient(90% 90% at 100% 0%,#F2F2F7,transparent 60%),linear-gradient(150deg,#000 0%,#48484A 60%,#C7C7CC 100%)}
+.media::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.18;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.stage{position:absolute;inset:0;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.item:hover .stage{transform:scale(1.035)}
+.item:hover .media::before{transform:scale(1.08)}
+.shot{position:absolute;top:50%;border-radius:10px;box-shadow:0 24px 50px -18px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08);object-fit:cover;background:#1C1C1E}
+/* Landing page layout: browser + phone */
+.browser{position:absolute;left:7%;top:12%;width:72%;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -24px rgba(0,0,0,.75)}
+.browser .bar{height:20px;display:flex;align-items:center;gap:5px;padding:0 9px;background:#F2F2F7}
+.browser .bar i{width:6px;height:6px;border-radius:50%;background:#C7C7CC}
+.browser img{width:100%;aspect-ratio:1.6;object-fit:cover;object-position:top}
+.phone{position:absolute;right:8%;top:16%;width:22%;aspect-ratio:9/19.5;border-radius:18px;padding:4px;background:#000;box-shadow:0 30px 50px -16px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,255,255,.12)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:14px}
+.wide{position:absolute;left:6%;width:88%;top:50%;transform:translateY(-50%);border-radius:10px;box-shadow:0 24px 50px -18px rgba(0,0,0,.7)}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border-radius:10px;padding:16px;font-size:14px;font-weight:600}
+.cap span:last-child{color:var(--muted);font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.empty{grid-column:1/-1;padding:40px 0;color:var(--muted)}
 
 /* Contact */
-.contact{padding:clamp(64px,9vw,110px) 0 clamp(48px,6vw,72px)}
-.cta{padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:end;overflow:hidden}
-.cta h2{font-weight:800;font-size:clamp(36px,5.4vw,68px);letter-spacing:-.04em;line-height:1}
-.cta h2 em{font-style:normal;background:linear-gradient(95deg,#000,#48484A 55%,#8E8E93);-webkit-background-clip:text;background-clip:text;color:transparent}
-.cta p{color:var(--muted);font-size:15px;line-height:1.6;max-width:420px}
+.contact{border-top:1px solid var(--line);padding:clamp(64px,9vw,120px) 0}
+.contact .in{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end}
+.contact h2{font-weight:800;font-size:clamp(36px,5.6vw,72px);letter-spacing:-.04em;line-height:1}
+.contact h2 em{font-style:normal;background:linear-gradient(95deg,#000,#48484A 55%,#8E8E93);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact p{color:var(--muted);font-size:15px;line-height:1.6;max-width:420px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;font-weight:700;font-size:14px;background:rgba(255,255,255,.75);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(0,0,0,.06),0 8px 20px -14px rgba(0,0,0,.4);transition:transform .2s}
-.btn:hover{transform:translateY(-1px)}
-.btn.primary{color:#fff;background:linear-gradient(100deg,#000,#3A3A3C);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 12px 28px -14px rgba(0,0,0,.6)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:28px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
-footer a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px -14px rgba(0,0,0,.45)}
+.btn.primary{border:0;color:#fff;background:linear-gradient(100deg,#000,#3A3A3C)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:28px;font-size:13px;color:var(--muted)}
+footer a:hover{color:var(--accent)}
 
-@media (max-width:1100px){
-  .stack{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .strip{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .strip figure:nth-child(n+4){display:none}
-}
-@media (max-width:900px){
-  .main{grid-template-columns:1fr}
-  .profile{display:grid;grid-template-columns:150px 1fr;align-items:start}
-  .profile .photo{grid-row:span 2;aspect-ratio:3/4}
-  .profile .facts{grid-column:1/-1}
-  .stack{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media (max-width:640px){
-  .typing{min-height:2.9em}
-    .stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
-  .stat{padding:14px;min-height:120px}
-  .stat b{font-size:28px}
-  .stat p{font-size:12px;margin-top:14px}
-  .stat small{display:none}
-  .two,.cta{grid-template-columns:1fr}
-  .recs{columns:1}
-  .profile{grid-template-columns:1fr}
-  .profile .photo{grid-row:auto;aspect-ratio:4/3.6}
-  .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .strip figure:nth-child(n+3){display:none}
-  .stack{grid-template-columns:1fr}
-  .role-top{flex-direction:column}
-  .when{text-align:left;align-items:flex-start;flex-direction:row;align-items:center}
-  .sec-h{flex-direction:column;gap:4px}
+/* Detail dialog */
+dialog{margin:auto;border:0;padding:0;border-radius:16px;width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--bg);color:var(--ink);box-shadow:0 40px 120px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(0,0,0,.5);backdrop-filter:blur(6px)}
+dialog[open]{animation:pop .3s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.d-head{position:relative;padding:clamp(22px,3vw,32px);padding-right:64px}
+.d-head small{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.d-head h2{font-weight:800;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.03em;margin-top:6px}
+.d-head p{color:var(--muted);line-height:1.6;margin-top:10px;max-width:640px}
+.x{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+.x:hover{background:var(--field)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0 clamp(22px,3vw,32px)}
+.kpis div{background:#fff;border-radius:10px;padding:16px}
+.kpis b{display:block;font-weight:800;font-size:clamp(18px,2vw,24px);letter-spacing:-.02em;color:var(--deep)}
+.kpis span{display:block;margin-top:4px;font-size:12px;color:var(--muted);line-height:1.4}
+.d-imgs{display:flex;gap:10px;overflow-x:auto;padding:20px clamp(22px,3vw,32px) 8px;scroll-snap-type:x mandatory}
+.d-imgs img{height:auto;width:auto;max-height:min(460px,56vh);max-width:100%;border-radius:10px;scroll-snap-align:start;flex:none;background:#fff}
+.d-foot{padding:16px clamp(22px,3vw,32px) clamp(22px,3vw,32px)}
+
+@media (max-width:760px){
+  .grid{grid-template-columns:1fr}
+  .filters{grid-template-columns:1fr}
+  .contact .in{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .banner p{display:none}
 }
 @media (max-width:420px){
   .links a{padding:7px 9px;font-size:12px}
@@ -220,123 +161,66 @@ footer a:hover{color:var(--ink)}
 </style>
 </head>
 <body>
-<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
 
 <header class="nav" id="top">
-  <div class="nav-in glass">
-    <a class="mark" href="work/" aria-label="Dennis Joseph, work"><i aria-hidden="true"></i><span>dennis.joseph</span></a>
+  <div class="nav-in">
+    <a class="mark" href="#top" aria-label="Dennis Joseph, back to top"><i aria-hidden="true"></i><span>dennis.joseph</span></a>
     <nav class="links" aria-label="Main">
-      <a href="work/">WORK</a>
-      <a href="./" aria-current="page">ABOUT</a>
-      <a href="work/contact/">CONTACT</a>
+      <a href="#all" aria-current="page">WORK</a>
+      <a href="about/">ABOUT</a>
+      <a href="contact/">CONTACT</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="banner">
-    <span class="sel"><i class="dot" aria-hidden="true"></i>Dubai, UAE</span>
-    <h1 class="grad">About Me</h1>
-    <p class="role-line">Head of Performance Marketing &amp; AI Growth</p>
-    <p class="typing" aria-label="Senior Digital Marketing Lead, 10 Years+ Performance Marketing Meta Partner ®, Google Ads PPC Expert, SEO Expert, Media Buyer, Lead Generation, AI &amp; Digital Transformation, CRM, Marketing Manager"><span id="typed" aria-hidden="true"></span><i class="caret" aria-hidden="true"></i></p>
+    <h1>Work</h1>
+    <p>Paid campaigns, roadshows and landing pages, each judged on qualified leads and closed deals.</p>
   </div>
 </section>
+<hr class="rule">
 
-<main class="wrap">
-  <div class="main">
-    <aside class="profile glass" aria-label="Profile">
-      <div class="photo"><img src="portfolio/img/me/hero.jpg" alt="Dennis Joseph Bug-os"></div>
-      <p class="intro">I’m Dennis Joseph Bug-os, a performance marketer based in Dubai. <span>Ten years in digital marketing, eight of them in UAE real estate. I judge every campaign on qualified leads, closed deals and commission, not clicks.</span></p>
-      <p class="bio">I run paid media for real estate and high-value services across the UAE, Europe and Asia: Google, Meta, TikTok, Snapchat, X and LinkedIn, tied to landing pages, CRM qualification and dashboards that leadership can read.</p>
-      <div class="facts">
-        <div class="fact"><span>Based in</span><b>Dubai, UAE</b></div>
-        <div class="fact"><span>Focus</span><b>Paid media &amp; lead quality</b></div>
-        <div class="fact"><span>Markets</span><b>UAE, Europe, Asia</b></div>
-        <div class="fact"><span>Education</span><b>B.Sc. Information Technology</b></div>
-      </div>
-    </aside>
-
-    <div>
-      <div class="stats">
-        <div class="stat glass"><div class="top"><b>10</b><small>years</small></div><p>Digital marketing</p></div>
-        <div class="stat glass"><div class="top"><b>8</b><small>years</small></div><p>UAE real estate</p></div>
-        <div class="stat glass"><div class="top"><b>85</b><small>deals</small></div><p>Closed through paid ads at Driven</p></div>
-      </div>
-
-      <div class="sec-h"><h2>Professional Experience</h2><span>(2020–2026)</span></div>
-      <div class="roles" id="roles"></div>
-    </div>
-  </div>
-
-  <section class="full" aria-labelledby="recs-h">
-    <div class="sec-h"><h2 id="recs-h">Trusted by the People I’ve Worked With</h2><span>Recommendations</span></div>
-    <p class="lede">Kind words from clients and colleagues I’ve worked alongside. Unedited and very much appreciated.</p>
-    <div class="recs" id="recs"></div>
-  </section>
-
-  <section class="full" aria-labelledby="rec-h">
-    <div class="sec-h"><h2 id="rec-h">Recognition</h2><span>Awards &amp; certifications</span></div>
-    <div class="two">
-      <div class="list glass">
-        <h3>Awards</h3>
-        <div class="row">Employee of the Month, Driven Forbes Global Properties<span>Sep 2025</span></div>
-        <div class="row">Marketing Star of the Quarter, Betterhomes<span>Q4 2023</span></div>
-        <div class="row">Concentrix Rockstar<span>Mar 2017</span></div>
-        <div class="row">Top QA Performer, Concentrix<span>Jun 2015</span></div>
-        <div class="row">B.Sc. Information Technology, STI College (full scholarship)<span>2014</span></div>
-      </div>
-      <div class="list glass">
-        <h3>Certifications</h3>
-        <div class="row">Advanced Google Ads Masterclass<span>Jan 2024</span></div>
-        <div class="row">Apple Search Ads Certified<span>Oct 2021</span></div>
-        <div class="row">Snapchat Advertising Essentials<span>Mar 2021</span></div>
-        <div class="row">Google Ads Search Certification<span>Sep 2020</span></div>
-        <div class="row">Meta Blueprint Core<span>Jan 2020</span></div>
-        <div class="row">TikTok Advertising Professional<span>Jan 2020</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="full" aria-labelledby="com-h">
-    <div class="sec-h"><h2 id="com-h">Learning with the platforms</h2><span>Community</span></div>
-    <p class="lede">Meta and Google partner communities, summits and real estate marketing groups I take part in.</p>
-    <div class="strip">
-      <figure class="glass"><img src="portfolio/img/deck/ev-meta-1.jpg" alt="At Meta's Dubai office" loading="lazy"><figcaption>Meta community</figcaption></figure>
-      <figure class="glass"><img src="portfolio/img/deck/ev-google-ai-summit.jpg" alt="At the Google AI Advance Summit" loading="lazy"><figcaption>Google AI Advance Summit</figcaption></figure>
-      <figure class="glass"><img src="portfolio/img/deck/ev-instagram.jpg" alt="At Meta with the Instagram logo" loading="lazy"><figcaption>Meta Growth AMs</figcaption></figure>
-      <figure class="glass"><img src="portfolio/img/deck/ev-marketeers-summit.jpg" alt="The Marketeers Summit, August 2024" loading="lazy"><figcaption>The Marketeers Summit 2024</figcaption></figure>
-      <figure class="glass"><img src="portfolio/img/deck/ev-google-1.jpg" alt="With Google's growth account manager" loading="lazy"><figcaption>Google growth AMs</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="full" aria-labelledby="stack-h">
-    <div class="sec-h"><h2 id="stack-h">Tools of the Trade</h2><span>My stack</span></div>
-    <p class="lede">The platforms I use day to day to plan, run, track and report campaigns.</p>
-    <div class="stack" id="stack"></div>
-    <div class="also">
-      <span class="pill">GA4 &amp; Tag Manager</span><span class="pill">Meta Pixel &amp; CAPI</span><span class="pill">Server-side tracking</span>
-      <span class="pill">Looker Studio</span><span class="pill">Power BI</span><span class="pill">Supermetrics</span><span class="pill">Microsoft Clarity</span>
-      <span class="pill">Zoho CRM</span><span class="pill">Zapier</span><span class="pill">ChatGPT</span><span class="pill">Claude</span><span class="pill">Google Gemini</span>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="cta glass">
-      <h2>Let’s start with a <em>conversation.</em></h2>
+<main class="wrap" id="all">
+  <div class="all">
+    <h2>All Work</h2>
+    <div class="filters">
       <div>
-        <p>Based in Dubai. Happy to walk through the numbers behind any campaign.</p>
-        <div class="btns">
-          <a class="btn primary" href="mailto:dennisjosephbug.os@gmail.com">Email me →</a>
-          <a class="btn" href="https://wa.me/971545271080" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn" href="DENNIS-CV-2026.pdf" target="_blank" rel="noopener">Download my CV</a>
+        <label for="f-type">Type</label>
+        <div class="field">
+          <select id="f-type"><option value="">All</option></select>
+          <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+      </div>
+      <div>
+        <label for="f-q">Company or project</label>
+        <div class="field">
+          <svg class="mag" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="f-q" type="search" placeholder="Search…" autocomplete="off">
         </div>
       </div>
     </div>
-  </section>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+  <div class="grid" id="grid"></div>
 </main>
 
+<section class="contact" id="contact">
+  <div class="wrap in">
+    <h2>Let’s start with a <em>conversation.</em></h2>
+    <div>
+      <p>Based in Dubai. Happy to walk through the numbers behind any campaign on this page.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:dennisjosephbug.os@gmail.com">Email me →</a>
+        <a class="btn" href="https://wa.me/971545271080" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="DENNIS-CV-2026.pdf" target="_blank" rel="noopener">Download my CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="footcta" aria-label="Get in touch">
-  <img src="work/img/dennis-portrait.jpg" alt="Dennis Joseph Bug-os" loading="lazy">
+  <img src="img/dennis-portrait.jpg" alt="Dennis Joseph Bug-os" loading="lazy">
   <div>
     <h2>Let’s grow your pipeline.</h2>
     <p>Head of Performance Marketing &amp; AI Growth, based in Dubai. Let’s connect.</p>
@@ -349,116 +233,147 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 
-<footer><div class="wrap"><span>© 2026 Dennis Joseph Bug-os · Dubai, UAE</span><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><span>© 2026 Dennis Joseph Bug-os · Dubai, UAE</span><span><a href="#top">Back to top ↑</a></span></div></footer>
+
+<dialog id="dlg" aria-labelledby="d-title">
+  <div class="d-head">
+    <small id="d-co"></small>
+    <h2 id="d-title"></h2>
+    <p id="d-text"></p>
+    <button class="x" type="button" aria-label="Close" onclick="this.closest('dialog').close()">×</button>
+  </div>
+  <div class="kpis" id="d-kpis"></div>
+  <div class="d-imgs" id="d-imgs"></div>
+  <div class="d-foot" id="d-foot"></div>
+</dialog>
 
 <script>
-// Career: figures match the main portfolio (2026 deck). end:null means current role.
-const ROLES = [
-  { co:"Driven Forbes Global Properties", title:"Head of Digital & Performance Marketing", start:"2025-06", end:null,
-    award:"Employee of the Month · Sep 2025",
-    desc:"Lead paid media across Google Ads, Meta, TikTok, Snapchat, X and LinkedIn for ten business verticals in the UAE, Europe and Asia.",
-    points:["AED 9.4M net commission from deals closed through paid ads (2025 – H1 2026)","85 property deals closed through paid ads, at 3.19x ROAS","Built executive dashboards across every channel","Mentor the paid media team"] },
-  { co:"K Estates", title:"Senior Digital Marketing Manager", start:"2024-12", end:"2025-06",
-    desc:"Managed the marketing team and all digital channels.",
-    points:["Planned CRM campaigns across email, WhatsApp, push and in-app messaging","Segmented SMS campaigns, including Bayn by ORA (AED 5.31M closed transaction)"] },
-  { co:"Betterhomes LLC", title:"Senior Performance Marketing Executive", start:"2023-01", end:"2024-12",
-    award:"Marketing Star of the Quarter · Q4 2023",
-    desc:"Performance marketing for off-plan launches and listings across Meta and Google.",
-    points:["Supported the California Village launch: AED 750M sales value, 240 units","Grew off-plan revenue to AED 8M from AED 3M (+125% off-plan commission)","9,700 leads generated"] },
-  { co:"Espace Real Estate", title:"Digital Marketing Lead", start:"2021-02", end:"2023-01",
-    desc:"Led the digital team with the Sales and Operations Directors.",
-    points:["Designed CRM and BI modules to speed up lead assignment and conversion"] },
-  { co:"Unique Properties", title:"Digital Marketing Executive", start:"2020-04", end:"2021-03",
-    desc:"Paid social, search and analytics, optimised daily.",
-    points:["Social ad optimisation on Facebook, Instagram, TikTok and Snapchat","SEO, Google Ads and analytics"] }
+// Work items: add an object to add a card. Figures match the main portfolio page (2026 deck).
+// layout: "fan" = creatives fanned on a gradient, "lp" = browser + phone, "wide" = one wide image.
+const D = "img/deck/", L = "img/";
+const WORK = [
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Dubai", type:"Landing page", tone:"black", layout:"lp", img:"rs-dubai", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/dubai/", text:"Meet a U.S. immigration attorney and a USCIS regional centre in person. Meta Ads to UAE residents, 10–11 Nov 2026 at The St. Regis.",
+    kpis:[["UAE residents","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Mumbai", type:"Landing page", tone:"graphite", layout:"lp", img:"rs-mumbai", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/mumbai/", text:"“Your children's American dream shouldn't depend on a lottery.” Meta Ads in India, 20–21 Nov 2026 at The St. Regis.",
+    kpis:[["India","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Singapore", type:"Landing page", tone:"silver", layout:"lp", img:"rs-singapore", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/singapore/", text:"A permanent family home that doesn't depend on your career. Meta Ads in Singapore, 20–21 Nov 2026.",
+    kpis:[["Singapore","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Hong Kong", type:"Landing page", tone:"black", layout:"lp", img:"rs-hong-kong", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/hong-kong/", text:"Keep Hong Kong as home, with a permanent second base in America. Meta Ads, 20–21 Nov 2026 at The St. Regis.",
+    kpis:[["Hong Kong","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 deadline page", type:"Landing page", tone:"graphite", layout:"lp", img:"eb5", right:"2026",
+    url:"https://eb5.quantumglobalresidency.com/", text:"File by 31 December to lock in the USD 800,000 minimum. Deadline campaign for global investors.",
+    kpis:[["Global investors","Market"],["Meta Ads","Channel"],["Eligibility call","Goal"]] },
+  { co:"Quantum Global Residency", title:"H-1B to Green Card quiz", type:"Landing page", tone:"silver", layout:"lp", img:"h1b", right:"2026",
+    url:"https://h1b.quantumglobalresidency.com/", text:"A 2-minute quiz funnel for H-1B holders looking for a faster route to a Green Card.",
+    kpis:[["H-1B holders","Market"],["Meta Ads","Channel"],["Qualifying quiz","Goal"]] },
+
+  { co:"Driven Properties Abu Dhabi", title:"Mamsha Gardens", type:"Off-plan launch", tone:"black", layout:"fan", imgs:["cs-mamsha-1","cs-mamsha-2"], right:"6.34x ROI",
+    text:"Off-plan launch with 20 ad creative variations in an A/B testing plan. Leads also cross-sold into other projects.",
+    kpis:[["1,619","Leads generated"],["13","Deals closed"],["AED 1.26M","Commission"],["6.34x","ROI"]] },
+  { co:"Driven Off-plan HQ", title:"Canal Front Residences", type:"Off-plan launch", tone:"graphite", layout:"fan", imgs:["cs-canal-1","cs-canal-2"], right:"AED 665K commission",
+    text:"AI-assisted workflows to scale content production, with a 58% qualification rate held through the campaign.",
+    kpis:[["1,132","Leads at AED 140 CPL"],["AED 230","Cost per qualified lead"],["6","Deals closed"],["AED 665K","Commission"]] },
+  { co:"Driven Properties", title:"City Walk Crestlane", type:"Off-plan launch", tone:"silver", layout:"fan", imgs:["cs-crestlane-1","cs-crestlane-2"], right:"71% qualified",
+    text:"Ten creative variations tested, with a 71% qualification rate held across the campaign.",
+    kpis:[["269","Leads at AED 186 CPL"],["71%","Qualification rate"],["AED 216K","Commission"],["4.34x","ROI"]] },
+  { co:"Driven Properties", title:"DIFC Google Ads campaign", type:"Search & listings", tone:"black", layout:"wide", imgs:["cs-difc-stats"], right:"6.75x ROAS",
+    text:"One qualified lead turned into 3 DIFC listings and an AED 703.7K rental transaction.",
+    kpis:[["AED 16.2K","Ad spend"],["65","Conversions at AED 249"],["AED 109.2K","Gross commission"],["6.75x","ROAS"]] },
+  { co:"Driven Properties", title:"Japan roadshow", type:"Event & roadshow", tone:"graphite", layout:"fan", imgs:["cs-japan-1","cs-japan-2"], right:"AED 8.8M booked",
+    text:"Paid campaign filling a Tokyo investor event. 67% of registrants attended and 12% of attendees booked.",
+    kpis:[["157","Leads, AED 56.4K spend"],["50","Attendees of 75 registered"],["6","Property bookings"],["AED 8.8M","Booked value"]] },
+  { co:"Driven Properties", title:"Women investment panel", type:"Event & roadshow", tone:"silver", layout:"fan", imgs:["cs-women-panel"], right:"AED 18.47 CPL",
+    text:"Lead generation for Driven's panel “Building the Future of Female Wealth” in Downtown Dubai.",
+    kpis:[["297","Leads"],["AED 18.47","Cost per lead"],["142K","Impressions"],["AED 5.5K","Ad spend"]] },
+  { co:"Driven España", title:"Marbella villas, UK market", type:"Event & roadshow", tone:"black", layout:"fan", imgs:["cs-spain-1","cs-spain-2"], right:"80% UK leads",
+    text:"UK-targeted Meta campaign for ultra-luxury villas in Marbella. 80% of leads came from the UK.",
+    kpis:[["38","Completed registrations"],["6","Qualified leads"],["€99.43","Blended CPL"],["1","Property viewing"]] },
+
+  { co:"Betterhomes", title:"California Village", type:"Off-plan launch", tone:"graphite", layout:"fan", imgs:["cs-california-1","cs-california-2","cs-california-3"], right:"240 units sold",
+    text:"Full-funnel launch across phases 1–3: 50+ static and 20+ video creatives, 30+ search ads, and English and Arabic landing pages.",
+    kpis:[["240","Units sold"],["AED 750M+","Development sales value"],["2,601+","Meta leads at AED 200"],["1,500+","Google Ads conversions"]] },
+  { co:"Betterhomes × Emaar", title:"Emaar Open House", type:"Event & roadshow", tone:"silver", layout:"fan", imgs:["cs-emaar-1","cs-emaar-2"], right:"4.94x ROAS",
+    text:"Aggressive performance strategy for an exclusive open house, kept cost-efficient end to end.",
+    kpis:[["285","Leads at AED 280 CPL"],["3","Deals closed"],["AED 394K","Revenue"],["4.94x","ROAS"]] },
+  { co:"Betterhomes × Emaar", title:"Clearpoint by Emaar", type:"Off-plan launch", tone:"black", layout:"fan", imgs:["cs-clearpoint-1","cs-clearpoint-2"], right:"2.47x ROAS",
+    text:"Lead generation for a waterfront development, from qualified demand to measurable sales.",
+    kpis:[["514","Leads at AED 326 CPL"],["5","Deals closed"],["AED 414K","Revenue"],["2.47x","ROAS"]] },
+  { co:"Betterhomes", title:"Nad Al Sheba Gardens", type:"Off-plan launch", tone:"graphite", layout:"fan", imgs:["cs-nadalsheba-1","cs-nadalsheba-2"], right:"5.91x ROAS",
+    text:"Bilingual campaign for freehold villas and townhouses, with the strongest ROAS of the Betterhomes launches.",
+    kpis:[["266","Leads at AED 214 CPL"],["2","Deals closed"],["AED 337K","Revenue"],["5.91x","ROAS"]] },
+  { co:"Betterhomes", title:"Seller & landlord listings", type:"Search & listings", tone:"silver", layout:"fan", imgs:["cs-listing-1","cs-listing-2","cs-listing-3"], right:"42 listings",
+    text:"English and Arabic search campaigns bringing owners who want to list their property with Betterhomes.",
+    kpis:[["952","Owner leads"],["42","Properties listed"],["4.41%","Lead-to-listing rate"],["AED 3,713","Cost per listing"]] },
+
+  { co:"K Estates", title:"Bayn by ORA SMS campaign", type:"SMS", tone:"black", layout:"fan", imgs:["cs-bayn-sms"], right:"AED 5.31M deal",
+    text:"Segmented SMS by property type, budget and buyer interest, with lead routing and agent follow-up.",
+    kpis:[["AED 5.31M","Closed transaction"],["60/40","Payment-plan offer"]] }
 ];
-const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fmt = ym => { const [y,m] = ym.split("-"); return `${MONTHS[m-1]} ${y}`; };
-const now = new Date(), nowYM = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}`;
-function span(a,b){ // inclusive months
-  const [ay,am] = a.split("-").map(Number), [by,bm] = b.split("-").map(Number);
-  const n = (by-ay)*12 + (bm-am) + 1, y = Math.floor(n/12), m = n%12;
-  return [y && `${y} ${y>1?"Years":"Year"}`, m && `${m} ${m>1?"Months":"Month"}`].filter(Boolean).join(" ");
+
+// Fan positions: centre x (%), rotation, height (%), stacking order
+const FAN = {
+  1:[[50,0,78,2]],
+  2:[[37,-5,74,1],[63,5,74,2]],
+  3:[[28,-7,60,1],[72,7,60,1],[50,0,68,2]]
+};
+function media(w){
+  if (w.layout === "lp") return `
+    <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="${L}${w.img}.jpg" alt="" loading="lazy"></div>
+    <div class="phone"><img src="${L}${w.img}-m.jpg" alt="" loading="lazy"></div>`;
+  if (w.layout === "wide") return `<img class="wide" src="${D}${w.imgs[0]}.jpg" alt="" loading="lazy">`;
+  const pos = FAN[Math.min(w.imgs.length,3)];
+  return w.imgs.slice(0,3).map((m,i) => {
+    const [x,r,h,z] = pos[i];
+    return `<img class="shot" src="${D}${m}.jpg" alt="" loading="lazy" style="left:${x}%;height:${h}%;z-index:${z};transform:translate(-50%,-50%) rotate(${r}deg)">`;
+  }).join("");
 }
-document.getElementById("roles").innerHTML = ROLES.map(r => `
-  <article class="role glass">
-    <div class="role-top">
-      <div>
-        <h3>${esc(r.co)}${r.end ? "" : ' <span class="live">Now</span>'}</h3>
-        <h4>${esc(r.title)}</h4>
-        ${r.award ? `<span class="award">★ ${esc(r.award)}</span>` : ""}
-      </div>
-      <div class="when"><span class="d">${fmt(r.start)} — ${r.end ? fmt(r.end) : "Present"}</span><span class="pill">${span(r.start, r.end || nowYM)}</span></div>
-    </div>
-    <p class="desc">${esc(r.desc)}</p>
-    <ul>${r.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
-  </article>`).join("");
 
-// Recommendations: quotes as published on the main site. Add an object to add a card.
-const RECS = [
-  { name:"Mary-Ann Soliguen", title:"Corp. Secretary", co:"Rizal Modern",
-    quote:"We are Satisfied with your work. You were very reachable, and you really customized our website in accordance with our preferences. Thank you! Keep it going." },
-  { name:"Wis Garcia", title:"Digital Specialist", co:"fäm Properties",
-    quote:"An incredible asset to our team! His positive attitude and dedication made a real difference. I truly appreciated his support and innovative ideas!" },
-  { name:"Gelan Dale Tan", title:"Performance Exec", co:"fäm Properties",
-    quote:"Working with Dennis is a fantastic experience. He is a true team player, always willing to help out and collaborate effectively." },
-  { name:"Kirt Brian Reguyal", title:"Software Engineer", co:"Armada",
-    quote:"I've been consistently impressed with his problem-solving abilities and attention to detail. He consistently goes above and beyond in his work." }
-];
-const initials = n => n.split(" ").filter(Boolean).map(w => w[0]).slice(0,2).join("").toUpperCase();
-document.getElementById("recs").innerHTML = RECS.map(r => `
-  <article class="rec glass">
-    <div class="rec-top">
-      <div><h3>${esc(r.name)}</h3><p class="t">${esc(r.title)}<br>${esc(r.co)}</p></div>
-      <span class="avatar" aria-hidden="true">${esc(initials(r.name))}</span>
-    </div>
-    <blockquote>“${esc(r.quote)}”</blockquote>
-  </article>`).join("");
+const grid = document.getElementById("grid");
+grid.innerHTML = WORK.map((w,i) => `
+  <a class="item" href="#${i}" data-i="${i}" aria-haspopup="dialog">
+    <h3>${esc(w.co)}</h3>
+    <div class="media t-${w.tone}"><div class="stage">${media(w)}</div></div>
+    <div class="cap"><span>${esc(w.title)}</span><span>${esc(w.right)}</span></div>
+  </a>`).join("") + `<p class="empty" id="empty" hidden>No work matches that search.</p>`;
 
-const T = "portfolio/img/deck/";
-const STACK = [
-  ["t-googleads","Google Ads","Search, display and video"],["t-meta","Meta Ads","Facebook and Instagram"],
-  ["t-tiktok","TikTok Ads","Short-form video ads"],["t-snapchat","Snapchat Ads","Snap and story ads"],
-  ["t-linkedin","LinkedIn Ads","Professional audiences"],["t-hubspot","HubSpot","CRM and email automation"],
-  ["t-salesforce","Salesforce","CRM and pipeline"],["t-bitrix24","Bitrix24","CRM and lead routing"],
-  ["t-propcrm","PropCRM","Real estate CRM"],["t-hootsuite","Hootsuite","Social scheduling"],
-  ["t-sproutsocial","Sprout Social","Social management"],["t-brandwatch","Brandwatch","Social listening"]
-];
-document.getElementById("stack").innerHTML = STACK.map(([img,name,what]) => `
-  <div class="tool glass"><span class="logo"><img src="${T}${img}.png" alt="" loading="lazy"></span><div><b>${esc(name)}</b><span>${esc(what)}</span></div></div>`).join("");
+// Filters
+const sel = document.getElementById("f-type"), q = document.getElementById("f-q"), count = document.getElementById("count");
+[...new Set(WORK.map(w => w.type))].forEach(t => sel.add(new Option(t, t)));
+function apply(){
+  const t = sel.value, s = q.value.trim().toLowerCase();
+  let n = 0;
+  grid.querySelectorAll(".item").forEach(el => {
+    const w = WORK[el.dataset.i];
+    const ok = (!t || w.type === t) && (!s || `${w.co} ${w.title} ${w.type}`.toLowerCase().includes(s));
+    el.hidden = !ok; if (ok) n++;
+  });
+  document.getElementById("empty").hidden = n > 0;
+  count.textContent = `${n} ${n === 1 ? "project" : "projects"}`;
+}
+sel.addEventListener("change", apply); q.addEventListener("input", apply); apply();
 
-// Typing roles under the title (same behaviour as the main site's header, no library)
-(function(){
-  const ROLES = ["Senior Digital Marketing Lead","10 Years+ Performance Marketing Meta Partner ®","Google Ads PPC Expert","SEO Expert","Media Buyer","Lead Generation","AI & Digital Transformation","CRM","Marketing Manager"];
-  const el = document.getElementById("typed");
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches){ el.textContent = ROLES.join(" · "); return; }
-  let i = 0, n = 0, del = false;
-  (function tick(){
-    const w = ROLES[i];
-    n += del ? -1 : 1;
-    el.textContent = w.slice(0, n);
-    let wait = del ? 30 : 55;
-    if (!del && n === w.length){ del = true; wait = 1800; }
-    else if (del && n === 0){ del = false; i = (i + 1) % ROLES.length; wait = 350; }
-    setTimeout(tick, wait);
-  })();
-})();
-
-// Sticky profile: stick at 88px, or lower so a tall card's bottom stays on screen
-(function(){
-  const card = document.querySelector(".profile");
-  const fit = () => card.style.setProperty("--stick", Math.min(88, innerHeight - card.offsetHeight - 16) + "px");
-  addEventListener("resize", fit); addEventListener("load", fit); fit();
-})();
-
-// Specular highlight that follows the pointer across glass surfaces
-document.addEventListener("pointermove", e => {
-  const g = e.target.closest && e.target.closest(".glass"); if (!g) return;
-  const r = g.getBoundingClientRect();
-  g.style.setProperty("--mx", `${e.clientX - r.left}px`);
-  g.style.setProperty("--my", `${e.clientY - r.top}px`);
-}, { passive:true });
+// Detail dialog
+const dlg = document.getElementById("dlg");
+grid.addEventListener("click", e => {
+  const el = e.target.closest(".item"); if (!el) return;
+  e.preventDefault();
+  const w = WORK[el.dataset.i];
+  document.getElementById("d-co").textContent = `${w.co} · ${w.type}`;
+  document.getElementById("d-title").textContent = w.title;
+  document.getElementById("d-text").textContent = w.text;
+  document.getElementById("d-kpis").innerHTML = w.kpis.map(k => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("");
+  const imgs = w.layout === "lp" ? [`${L}${w.img}.jpg`, `${L}${w.img}-m.jpg`] : w.imgs.map(m => `${D}${m}.jpg`);
+  document.getElementById("d-imgs").innerHTML = imgs.map((src,i) => `<img src="${src}" alt="${esc(w.title)} ${i+1}">`).join("");
+  document.getElementById("d-foot").innerHTML = w.url ? `<a class="btn primary" href="${esc(w.url)}" target="_blank" rel="noopener">Visit live page ↗</a>` : "";
+  dlg.showModal();
+});
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 </script>
 </body>
 </html>
