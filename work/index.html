@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work · Dennis Joseph</title>
+<meta name="description" content="Selected performance marketing work by Dennis Joseph Bug-os: real estate launches, roadshows and landing pages across the UAE, Europe and Asia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F5F5; --ink:#1D1D1F; --muted:#6E6E73; --line:#E3E3E3; --field:#EBEBEB; --card:#FFFFFF;
+  --accent:#1D1D1F; --deep:#1D1D1F;
+  --r:12px; --pad:clamp(16px,3.2vw,32px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-weight:500;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Nav: floating glass bar (matches About page) */
+.nav{position:sticky;top:10px;z-index:20;padding:0 10px}
+.nav-in{position:relative;max-width:1424px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;border-radius:18px;
+  background:linear-gradient(140deg,rgba(255,255,255,.78),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 1px rgba(255,255,255,.6),0 18px 44px -30px rgba(0,0,0,.4),0 2px 8px -3px rgba(0,0,0,.06)}
+.mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:-.01em;color:var(--accent)}
+.mark i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#000,#3A3A3C 55%,#AEAEB2);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.links{display:flex;gap:4px;font-weight:600;font-size:13px;letter-spacing:.03em}
+.links a{padding:8px 14px;border-radius:12px;transition:background .25s}
+.links a:hover{background:rgba(255,255,255,.7)}
+.links a[aria-current]{background:#1D1D1F;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+
+/* Hero */
+.hero{padding:12px 8px 8px;max-width:1440px;margin:0 auto}
+.banner{position:relative;overflow:hidden;border-radius:var(--r);height:clamp(220px,38vw,420px);display:flex;align-items:flex-end;
+  background:
+    radial-gradient(60% 90% at 92% 8%, rgba(242,242,247,.9) 0%, rgba(174,174,178,.5) 30%, transparent 62%),
+    radial-gradient(55% 80% at 100% 100%, rgba(72,72,74,.9) 0%, transparent 70%),
+    radial-gradient(70% 120% at 58% 50%, rgba(58,58,60,.75) 0%, transparent 70%),
+    linear-gradient(100deg, #000 0%, #0A0A0B 20%, #1C1C1E 42%, #3A3A3C 64%, #8E8E93 84%, #D1D1D6 100%);}
+.banner::before{content:"";position:absolute;inset:-20%;
+  background:linear-gradient(118deg, transparent 38%, rgba(255,255,255,.22) 50%, rgba(255,255,255,0) 58%),
+             linear-gradient(118deg, transparent 56%, rgba(0,0,0,.4) 64%, transparent 74%);
+  filter:blur(18px);animation:sweep 14s ease-in-out infinite alternate}
+.banner::after{content:"";position:absolute;inset:0;opacity:.32;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes sweep{from{transform:translateX(-4%)}to{transform:translateX(6%)}}
+@media (prefers-reduced-motion:reduce){.banner::before{animation:none}}
+.banner h1{position:relative;z-index:1;color:#fff;font-weight:800;font-size:clamp(56px,9vw,112px);letter-spacing:-.045em;line-height:.9;padding:0 clamp(20px,4vw,40px) clamp(24px,4vw,44px)}
+.banner p{position:absolute;z-index:1;right:clamp(20px,4vw,40px);bottom:clamp(26px,4vw,46px);max-width:300px;color:rgba(255,255,255,.88);font-size:14px;line-height:1.5;text-align:right}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
+
+/* Work list */
+.wrap{max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+.all{padding:clamp(56px,8vw,96px) 0 24px}
+.all h2{font-weight:800;font-size:clamp(26px,3vw,32px);letter-spacing:-.025em}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.filters label{display:block;font-size:12px;font-weight:600;color:#3A3A3C;margin-bottom:8px}
+.field{position:relative}
+.field select,.field input{width:100%;appearance:none;-webkit-appearance:none;border:1px solid transparent;background:var(--field);border-radius:8px;height:40px;padding:0 12px;font:500 13px Manrope,sans-serif;color:var(--ink);transition:border-color .2s,background .2s}
+.field select:hover,.field input:hover{background:#E5E5E5}
+.field select:focus,.field input:focus{outline:none;border-color:var(--accent);background:#fff}
+.field svg{position:absolute;top:50%;transform:translateY(-50%);pointer-events:none;color:#86868B}
+.field .chev{right:12px}
+.field .mag{left:12px}
+.field input{padding-left:34px}
+.count{margin-top:14px;font-size:13px;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,64px) 16px;padding:clamp(28px,4vw,44px) 0 clamp(64px,9vw,120px)}
+.item{display:flex;flex-direction:column;gap:14px;cursor:pointer;text-align:left;background:none;border:0;padding:0;font:inherit;color:inherit}
+.item[hidden]{display:none}
+.item h3{font-weight:700;font-size:clamp(17px,1.6vw,20px);letter-spacing:-.015em}
+.media{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:1.45;isolation:isolate}
+.media::before{content:"";position:absolute;inset:0;z-index:-1;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.media.t-black::before{background:radial-gradient(80% 90% at 85% 0%,rgba(142,142,147,.45),transparent 60%),linear-gradient(140deg,#000 0%,#111113 55%,#2C2C2E 100%)}
+.media.t-graphite::before{background:radial-gradient(70% 80% at 10% 100%,rgba(0,0,0,.7),transparent 60%),linear-gradient(135deg,#1C1C1E 0%,#3A3A3C 50%,#8E8E93 100%)}
+.media.t-silver::before{background:radial-gradient(90% 90% at 100% 0%,#F2F2F7,transparent 60%),linear-gradient(150deg,#000 0%,#48484A 60%,#C7C7CC 100%)}
+.media::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.18;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.stage{position:absolute;inset:0;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.item:hover .stage{transform:scale(1.035)}
+.item:hover .media::before{transform:scale(1.08)}
+.shot{position:absolute;top:50%;border-radius:10px;box-shadow:0 24px 50px -18px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08);object-fit:cover;background:#1C1C1E}
+/* Landing page layout: browser + phone */
+.browser{position:absolute;left:7%;top:12%;width:72%;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -24px rgba(0,0,0,.75)}
+.browser .bar{height:20px;display:flex;align-items:center;gap:5px;padding:0 9px;background:#F2F2F7}
+.browser .bar i{width:6px;height:6px;border-radius:50%;background:#C7C7CC}
+.browser img{width:100%;aspect-ratio:1.6;object-fit:cover;object-position:top}
+.phone{position:absolute;right:8%;top:16%;width:22%;aspect-ratio:9/19.5;border-radius:18px;padding:4px;background:#000;box-shadow:0 30px 50px -16px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,255,255,.12)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:14px}
+.wide{position:absolute;left:6%;width:88%;top:50%;transform:translateY(-50%);border-radius:10px;box-shadow:0 24px 50px -18px rgba(0,0,0,.7)}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border-radius:10px;padding:16px;font-size:14px;font-weight:600}
+.cap span:last-child{color:var(--muted);font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.empty{grid-column:1/-1;padding:40px 0;color:var(--muted)}
+
+/* Contact */
+.contact{border-top:1px solid var(--line);padding:clamp(64px,9vw,120px) 0}
+.contact .in{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end}
+.contact h2{font-weight:800;font-size:clamp(36px,5.6vw,72px);letter-spacing:-.04em;line-height:1}
+.contact h2 em{font-style:normal;background:linear-gradient(95deg,#000,#48484A 55%,#8E8E93);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact p{color:var(--muted);font-size:15px;line-height:1.6;max-width:420px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px -14px rgba(0,0,0,.45)}
+.btn.primary{border:0;color:#fff;background:linear-gradient(100deg,#000,#3A3A3C)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:28px;font-size:13px;color:var(--muted)}
+footer a:hover{color:var(--accent)}
+
+/* Detail dialog */
+dialog{margin:auto;border:0;padding:0;border-radius:16px;width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--bg);color:var(--ink);box-shadow:0 40px 120px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(0,0,0,.5);backdrop-filter:blur(6px)}
+dialog[open]{animation:pop .3s cubic-bezier(.2,.7,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.d-head{position:relative;padding:clamp(22px,3vw,32px);padding-right:64px}
+.d-head small{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.d-head h2{font-weight:800;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.03em;margin-top:6px}
+.d-head p{color:var(--muted);line-height:1.6;margin-top:10px;max-width:640px}
+.x{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+.x:hover{background:var(--field)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0 clamp(22px,3vw,32px)}
+.kpis div{background:#fff;border-radius:10px;padding:16px}
+.kpis b{display:block;font-weight:800;font-size:clamp(18px,2vw,24px);letter-spacing:-.02em;color:var(--deep)}
+.kpis span{display:block;margin-top:4px;font-size:12px;color:var(--muted);line-height:1.4}
+.d-imgs{display:flex;gap:10px;overflow-x:auto;padding:20px clamp(22px,3vw,32px) 8px;scroll-snap-type:x mandatory}
+.d-imgs img{height:auto;width:auto;max-height:min(460px,56vh);max-width:100%;border-radius:10px;scroll-snap-align:start;flex:none;background:#fff}
+.d-foot{padding:16px clamp(22px,3vw,32px) clamp(22px,3vw,32px)}
+
+@media (max-width:760px){
+  .grid{grid-template-columns:1fr}
+  .filters{grid-template-columns:1fr}
+  .contact .in{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .banner p{display:none}
+}
+@media (max-width:420px){
+  .links a{padding:7px 9px;font-size:12px}
+  .mark span{display:none}
+}
+
+/* Footer banner with portrait (after the contact section) */
+.footcta{position:relative;overflow:hidden;isolation:isolate;width:calc(100% - 2*var(--pad));max-width:1200px;margin:0 auto clamp(40px,6vw,72px);border-radius:16px;padding:clamp(22px,3vw,32px);
+  display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,56px);align-items:center;color:#fff;
+  background:radial-gradient(60% 120% at 90% 10%,rgba(242,242,247,.75),rgba(174,174,178,.35) 35%,transparent 65%),
+             radial-gradient(70% 140% at 55% 60%,rgba(58,58,60,.8),transparent 70%),
+             linear-gradient(100deg,#000 0%,#0A0A0B 22%,#1C1C1E 45%,#3A3A3C 68%,#8E8E93 88%,#C7C7CC 100%)}
+.footcta::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.28;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.footcta img{width:clamp(120px,14vw,170px);aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 20px 40px -20px rgba(0,0,0,.8)}
+.footcta h2{font-weight:800;font-size:clamp(26px,3.2vw,40px);letter-spacing:-.03em;line-height:1.1;color:#fff}
+.footcta p{margin-top:12px;font-size:15px;line-height:1.5;color:rgba(255,255,255,.85);max-width:none}
+.fc-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.fc-ic,.fc-cv{display:inline-flex;align-items:center;justify-content:center;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.75);color:#fff;transition:background .2s,color .2s}
+.fc-ic{width:44px}
+.fc-cv{gap:10px;padding:0 24px;font-size:15px;font-weight:600}
+.fc-ic:hover,.fc-cv:hover{background:#fff;color:#000}
+.fc-ic svg{width:19px;height:19px}
+@media (max-width:640px){.footcta{grid-template-columns:1fr;text-align:left;background:radial-gradient(90% 60% at 100% 0%,rgba(142,142,147,.45),transparent 70%),linear-gradient(160deg,#000 0%,#1C1C1E 55%,#3A3A3C 100%)}.footcta img{width:110px}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="mark" href="#top" aria-label="Dennis Joseph, back to top"><i aria-hidden="true"></i><span>dennis.joseph</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#all" aria-current="page">WORK</a>
+      <a href="about/">ABOUT</a>
+      <a href="contact/">CONTACT</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="banner">
+    <h1>Work</h1>
+    <p>Paid campaigns, roadshows and landing pages, each judged on qualified leads and closed deals.</p>
+  </div>
+</section>
+<hr class="rule">
+
+<main class="wrap" id="all">
+  <div class="all">
+    <h2>All Work</h2>
+    <div class="filters">
+      <div>
+        <label for="f-type">Type</label>
+        <div class="field">
+          <select id="f-type"><option value="">All</option></select>
+          <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+      </div>
+      <div>
+        <label for="f-q">Company or project</label>
+        <div class="field">
+          <svg class="mag" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="f-q" type="search" placeholder="Search…" autocomplete="off">
+        </div>
+      </div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap in">
+    <h2>Let’s start with a <em>conversation.</em></h2>
+    <div>
+      <p>Based in Dubai. Happy to walk through the numbers behind any campaign on this page.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:dennisjosephbug.os@gmail.com">Email me →</a>
+        <a class="btn" href="https://wa.me/971545271080" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="../DENNIS-CV-2026.pdf" target="_blank" rel="noopener">Download my CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="footcta" aria-label="Get in touch">
+  <img src="../work/img/dennis-portrait.jpg" alt="Dennis Joseph Bug-os" loading="lazy">
+  <div>
+    <h2>Let’s grow your pipeline.</h2>
+    <p>Head of Performance Marketing &amp; AI Growth, based in Dubai. Let’s connect.</p>
+    <div class="fc-row">
+      <a class="fc-ic" href="https://www.linkedin.com/in/iamdennisjoseph/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5v6M7.5 7.5v.01M11 16.5v-6M11 13.2c0-1.6 1-2.7 2.5-2.7s2.5 1 2.5 2.7v3.3"/></svg></a>
+      <a class="fc-ic" href="mailto:dennisjosephbug.os@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg></a>
+      <a class="fc-ic" href="https://wa.me/971545271080" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l1.2-3.8A8 8 0 1 1 8 19z"/><path d="M9 9.2c.2 2.6 2.4 4.9 5 5.3l1.1-1.2-1.6-.9-.7.7c-1-.4-1.9-1.3-2.3-2.3l.7-.7-.9-1.6z"/></svg></a>
+      <a class="fc-cv" href="../DENNIS-CV-2026.pdf" target="_blank" rel="noopener">Download my CV <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Dennis Joseph Bug-os · Dubai, UAE</span><span><a href="#top">Back to top ↑</a></span></div></footer>
+
+<dialog id="dlg" aria-labelledby="d-title">
+  <div class="d-head">
+    <small id="d-co"></small>
+    <h2 id="d-title"></h2>
+    <p id="d-text"></p>
+    <button class="x" type="button" aria-label="Close" onclick="this.closest('dialog').close()">×</button>
+  </div>
+  <div class="kpis" id="d-kpis"></div>
+  <div class="d-imgs" id="d-imgs"></div>
+  <div class="d-foot" id="d-foot"></div>
+</dialog>
+
+<script>
+// Work items: add an object to add a card. Figures match the main portfolio page (2026 deck).
+// layout: "fan" = creatives fanned on a gradient, "lp" = browser + phone, "wide" = one wide image.
+const D = "../portfolio/img/deck/", L = "../portfolio/img/";
+const WORK = [
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Dubai", type:"Landing page", tone:"black", layout:"lp", img:"rs-dubai", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/dubai/", text:"Meet a U.S. immigration attorney and a USCIS regional centre in person. Meta Ads to UAE residents, 10–11 Nov 2026 at The St. Regis.",
+    kpis:[["UAE residents","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Mumbai", type:"Landing page", tone:"graphite", layout:"lp", img:"rs-mumbai", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/mumbai/", text:"“Your children's American dream shouldn't depend on a lottery.” Meta Ads in India, 20–21 Nov 2026 at The St. Regis.",
+    kpis:[["India","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Singapore", type:"Landing page", tone:"silver", layout:"lp", img:"rs-singapore", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/singapore/", text:"A permanent family home that doesn't depend on your career. Meta Ads in Singapore, 20–21 Nov 2026.",
+    kpis:[["Singapore","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 Roadshow, Hong Kong", type:"Landing page", tone:"black", layout:"lp", img:"rs-hong-kong", right:"2026",
+    url:"https://roadshow.quantumglobalresidency.com/hong-kong/", text:"Keep Hong Kong as home, with a permanent second base in America. Meta Ads, 20–21 Nov 2026 at The St. Regis.",
+    kpis:[["Hong Kong","Market"],["Meta Ads","Channel"],["Private session","Goal"]] },
+  { co:"Quantum Global Residency", title:"EB-5 deadline page", type:"Landing page", tone:"graphite", layout:"lp", img:"eb5", right:"2026",
+    url:"https://eb5.quantumglobalresidency.com/", text:"File by 31 December to lock in the USD 800,000 minimum. Deadline campaign for global investors.",
+    kpis:[["Global investors","Market"],["Meta Ads","Channel"],["Eligibility call","Goal"]] },
+  { co:"Quantum Global Residency", title:"H-1B to Green Card quiz", type:"Landing page", tone:"silver", layout:"lp", img:"h1b", right:"2026",
+    url:"https://h1b.quantumglobalresidency.com/", text:"A 2-minute quiz funnel for H-1B holders looking for a faster route to a Green Card.",
+    kpis:[["H-1B holders","Market"],["Meta Ads","Channel"],["Qualifying quiz","Goal"]] },
+
+  { co:"Driven Properties Abu Dhabi", title:"Mamsha Gardens", type:"Off-plan launch", tone:"black", layout:"fan", imgs:["cs-mamsha-1","cs-mamsha-2"], right:"6.34x ROI",
+    text:"Off-plan launch with 20 ad creative variations in an A/B testing plan. Leads also cross-sold into other projects.",
+    kpis:[["1,619","Leads generated"],["13","Deals closed"],["AED 1.26M","Commission"],["6.34x","ROI"]] },
+  { co:"Driven Off-plan HQ", title:"Canal Front Residences", type:"Off-plan launch", tone:"graphite", layout:"fan", imgs:["cs-canal-1","cs-canal-2"], right:"AED 665K commission",
+    text:"AI-assisted workflows to scale content production, with a 58% qualification rate held through the campaign.",
+    kpis:[["1,132","Leads at AED 140 CPL"],["AED 230","Cost per qualified lead"],["6","Deals closed"],["AED 665K","Commission"]] },
+  { co:"Driven Properties", title:"City Walk Crestlane", type:"Off-plan launch", tone:"silver", layout:"fan", imgs:["cs-crestlane-1","cs-crestlane-2"], right:"71% qualified",
+    text:"Ten creative variations tested, with a 71% qualification rate held across the campaign.",
+    kpis:[["269","Leads at AED 186 CPL"],["71%","Qualification rate"],["AED 216K","Commission"],["4.34x","ROI"]] },
+  { co:"Driven Properties", title:"DIFC Google Ads campaign", type:"Search & listings", tone:"black", layout:"wide", imgs:["cs-difc-stats"], right:"6.75x ROAS",
+    text:"One qualified lead turned into 3 DIFC listings and an AED 703.7K rental transaction.",
+    kpis:[["AED 16.2K","Ad spend"],["65","Conversions at AED 249"],["AED 109.2K","Gross commission"],["6.75x","ROAS"]] },
+  { co:"Driven Properties", title:"Japan roadshow", type:"Event & roadshow", tone:"graphite", layout:"fan", imgs:["cs-japan-1","cs-japan-2"], right:"AED 8.8M booked",
+    text:"Paid campaign filling a Tokyo investor event. 67% of registrants attended and 12% of attendees booked.",
+    kpis:[["157","Leads, AED 56.4K spend"],["50","Attendees of 75 registered"],["6","Property bookings"],["AED 8.8M","Booked value"]] },
+  { co:"Driven Properties", title:"Women investment panel", type:"Event & roadshow", tone:"silver", layout:"fan", imgs:["cs-women-panel"], right:"AED 18.47 CPL",
+    text:"Lead generation for Driven's panel “Building the Future of Female Wealth” in Downtown Dubai.",
+    kpis:[["297","Leads"],["AED 18.47","Cost per lead"],["142K","Impressions"],["AED 5.5K","Ad spend"]] },
+  { co:"Driven España", title:"Marbella villas, UK market", type:"Event & roadshow", tone:"black", layout:"fan", imgs:["cs-spain-1","cs-spain-2"], right:"80% UK leads",
+    text:"UK-targeted Meta campaign for ultra-luxury villas in Marbella. 80% of leads came from the UK.",
+    kpis:[["38","Completed registrations"],["6","Qualified leads"],["€99.43","Blended CPL"],["1","Property viewing"]] },
+
+  { co:"Betterhomes", title:"California Village", type:"Off-plan launch", tone:"graphite", layout:"fan", imgs:["cs-california-1","cs-california-2","cs-california-3"], right:"240 units sold",
+    text:"Full-funnel launch across phases 1–3: 50+ static and 20+ video creatives, 30+ search ads, and English and Arabic landing pages.",
+    kpis:[["240","Units sold"],["AED 750M+","Development sales value"],["2,601+","Meta leads at AED 200"],["1,500+","Google Ads conversions"]] },
+  { co:"Betterhomes × Emaar", title:"Emaar Open House", type:"Event & roadshow", tone:"silver", layout:"fan", imgs:["cs-emaar-1","cs-emaar-2"], right:"4.94x ROAS",
+    text:"Aggressive performance strategy for an exclusive open house, kept cost-efficient end to end.",
+    kpis:[["285","Leads at AED 280 CPL"],["3","Deals closed"],["AED 394K","Revenue"],["4.94x","ROAS"]] },
+  { co:"Betterhomes × Emaar", title:"Clearpoint by Emaar", type:"Off-plan launch", tone:"black", layout:"fan", imgs:["cs-clearpoint-1","cs-clearpoint-2"], right:"2.47x ROAS",
+    text:"Lead generation for a waterfront development, from qualified demand to measurable sales.",
+    kpis:[["514","Leads at AED 326 CPL"],["5","Deals closed"],["AED 414K","Revenue"],["2.47x","ROAS"]] },
+  { co:"Betterhomes", title:"Nad Al Sheba Gardens", type:"Off-plan launch", tone:"graphite", layout:"fan", imgs:["cs-nadalsheba-1","cs-nadalsheba-2"], right:"5.91x ROAS",
+    text:"Bilingual campaign for freehold villas and townhouses, with the strongest ROAS of the Betterhomes launches.",
+    kpis:[["266","Leads at AED 214 CPL"],["2","Deals closed"],["AED 337K","Revenue"],["5.91x","ROAS"]] },
+  { co:"Betterhomes", title:"Seller & landlord listings", type:"Search & listings", tone:"silver", layout:"fan", imgs:["cs-listing-1","cs-listing-2","cs-listing-3"], right:"42 listings",
+    text:"English and Arabic search campaigns bringing owners who want to list their property with Betterhomes.",
+    kpis:[["952","Owner leads"],["42","Properties listed"],["4.41%","Lead-to-listing rate"],["AED 3,713","Cost per listing"]] },
+
+  { co:"K Estates", title:"Bayn by ORA SMS campaign", type:"SMS", tone:"black", layout:"fan", imgs:["cs-bayn-sms"], right:"AED 5.31M deal",
+    text:"Segmented SMS by property type, budget and buyer interest, with lead routing and agent follow-up.",
+    kpis:[["AED 5.31M","Closed transaction"],["60/40","Payment-plan offer"]] }
+];
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// Fan positions: centre x (%), rotation, height (%), stacking order
+const FAN = {
+  1:[[50,0,78,2]],
+  2:[[37,-5,74,1],[63,5,74,2]],
+  3:[[28,-7,60,1],[72,7,60,1],[50,0,68,2]]
+};
+function media(w){
+  if (w.layout === "lp") return `
+    <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="${L}${w.img}.jpg" alt="" loading="lazy"></div>
+    <div class="phone"><img src="${L}${w.img}-m.jpg" alt="" loading="lazy"></div>`;
+  if (w.layout === "wide") return `<img class="wide" src="${D}${w.imgs[0]}.jpg" alt="" loading="lazy">`;
+  const pos = FAN[Math.min(w.imgs.length,3)];
+  return w.imgs.slice(0,3).map((m,i) => {
+    const [x,r,h,z] = pos[i];
+    return `<img class="shot" src="${D}${m}.jpg" alt="" loading="lazy" style="left:${x}%;height:${h}%;z-index:${z};transform:translate(-50%,-50%) rotate(${r}deg)">`;
+  }).join("");
+}
+
+const grid = document.getElementById("grid");
+grid.innerHTML = WORK.map((w,i) => `
+  <a class="item" href="#${i}" data-i="${i}" aria-haspopup="dialog">
+    <h3>${esc(w.co)}</h3>
+    <div class="media t-${w.tone}"><div class="stage">${media(w)}</div></div>
+    <div class="cap"><span>${esc(w.title)}</span><span>${esc(w.right)}</span></div>
+  </a>`).join("") + `<p class="empty" id="empty" hidden>No work matches that search.</p>`;
+
+// Filters
+const sel = document.getElementById("f-type"), q = document.getElementById("f-q"), count = document.getElementById("count");
+[...new Set(WORK.map(w => w.type))].forEach(t => sel.add(new Option(t, t)));
+function apply(){
+  const t = sel.value, s = q.value.trim().toLowerCase();
+  let n = 0;
+  grid.querySelectorAll(".item").forEach(el => {
+    const w = WORK[el.dataset.i];
+    const ok = (!t || w.type === t) && (!s || `${w.co} ${w.title} ${w.type}`.toLowerCase().includes(s));
+    el.hidden = !ok; if (ok) n++;
+  });
+  document.getElementById("empty").hidden = n > 0;
+  count.textContent = `${n} ${n === 1 ? "project" : "projects"}`;
+}
+sel.addEventListener("change", apply); q.addEventListener("input", apply); apply();
+
+// Detail dialog
+const dlg = document.getElementById("dlg");
+grid.addEventListener("click", e => {
+  const el = e.target.closest(".item"); if (!el) return;
+  e.preventDefault();
+  const w = WORK[el.dataset.i];
+  document.getElementById("d-co").textContent = `${w.co} · ${w.type}`;
+  document.getElementById("d-title").textContent = w.title;
+  document.getElementById("d-text").textContent = w.text;
+  document.getElementById("d-kpis").innerHTML = w.kpis.map(k => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("");
+  const imgs = w.layout === "lp" ? [`${L}${w.img}.jpg`, `${L}${w.img}-m.jpg`] : w.imgs.map(m => `${D}${m}.jpg`);
+  document.getElementById("d-imgs").innerHTML = imgs.map((src,i) => `<img src="${src}" alt="${esc(w.title)} ${i+1}">`).join("");
+  document.getElementById("d-foot").innerHTML = w.url ? `<a class="btn primary" href="${esc(w.url)}" target="_blank" rel="noopener">Visit live page ↗</a>` : "";
+  dlg.showModal();
+});
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+</script>
+</body>
+</html>
