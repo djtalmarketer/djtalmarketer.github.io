@@ -35,22 +35,15 @@ img{display:block;max-width:100%}
 
 /* Hero */
 .hero{padding:12px 8px 8px;max-width:1440px;margin:0 auto}
-.banner{position:relative;overflow:hidden;border-radius:var(--r);height:clamp(220px,38vw,420px);display:flex;align-items:flex-end;
-  background:
-    radial-gradient(60% 90% at 92% 8%, rgba(242,242,247,.9) 0%, rgba(174,174,178,.5) 30%, transparent 62%),
-    radial-gradient(55% 80% at 100% 100%, rgba(72,72,74,.9) 0%, transparent 70%),
-    radial-gradient(70% 120% at 58% 50%, rgba(58,58,60,.75) 0%, transparent 70%),
-    linear-gradient(100deg, #000 0%, #0A0A0B 20%, #1C1C1E 42%, #3A3A3C 64%, #8E8E93 84%, #D1D1D6 100%);}
-.banner::before{content:"";position:absolute;inset:-20%;
-  background:linear-gradient(118deg, transparent 38%, rgba(255,255,255,.22) 50%, rgba(255,255,255,0) 58%),
-             linear-gradient(118deg, transparent 56%, rgba(0,0,0,.4) 64%, transparent 74%);
-  filter:blur(18px);animation:sweep 14s ease-in-out infinite alternate}
-.banner::after{content:"";position:absolute;inset:0;opacity:.32;mix-blend-mode:overlay;pointer-events:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-@keyframes sweep{from{transform:translateX(-4%)}to{transform:translateX(6%)}}
-@media (prefers-reduced-motion:reduce){.banner::before{animation:none}}
-.banner h1{position:relative;z-index:1;color:#fff;font-weight:800;font-size:clamp(56px,9vw,112px);letter-spacing:-.045em;line-height:.9;padding:0 clamp(20px,4vw,40px) clamp(24px,4vw,44px)}
-.banner p{position:absolute;z-index:1;right:clamp(20px,4vw,40px);bottom:clamp(26px,4vw,46px);max-width:300px;color:rgba(255,255,255,.88);font-size:14px;line-height:1.5;text-align:right}
+.banner{position:relative;overflow:hidden;border-radius:28px;padding:clamp(36px,6vw,80px) clamp(24px,6vw,96px);background:#EDEDF0;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(0,0,0,.03)}
+.banner::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(40% 70% at 100% 0%,rgba(255,255,255,.7),transparent 70%)}
+.sel{position:relative;display:inline-flex;align-items:center;gap:14px;height:44px;padding:0 18px 0 20px;border-radius:999px;border:1px solid #86868B;font-size:clamp(17px,1.6vw,21px);font-weight:700;color:#1D1D1F;letter-spacing:-.01em}
+.sel .dot{width:8px;height:8px;border-radius:50%;background:#30D158;box-shadow:0 0 0 3px rgba(48,209,88,.2)}
+.grad{background:linear-gradient(95deg,#000,#48484A 55%,#8E8E93);-webkit-background-clip:text;background-clip:text;color:transparent}
+.banner h1{position:relative;font-weight:800;font-size:clamp(52px,8.6vw,112px);letter-spacing:-.045em;line-height:.95;margin:clamp(22px,3vw,34px) 0 clamp(14px,2vw,22px);padding-bottom:.06em;width:fit-content}
+.banner .lede{position:relative;max-width:640px;font-weight:500;font-size:clamp(17px,1.8vw,24px);line-height:1.45;letter-spacing:-.01em;color:#6E6E73}
 .rule{border:0;border-top:1px solid var(--line);margin:0}
 
 /* Work list */
@@ -133,7 +126,6 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.7,.2,1)}
   .filters{grid-template-columns:1fr}
   .contact .in{grid-template-columns:1fr}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .banner p{display:none}
 }
 @media (max-width:420px){
   .links a{padding:7px 9px;font-size:12px}
@@ -175,8 +167,9 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.7,.2,1)}
 
 <section class="hero">
   <div class="banner">
-    <h1>Work</h1>
-    <p>Paid campaigns, roadshows and landing pages, each judged on qualified leads and closed deals.</p>
+    <span class="sel"><i class="dot" aria-hidden="true"></i>Dubai, UAE</span>
+    <h1 class="grad">Work</h1>
+    <p class="lede">Paid campaigns, roadshows and landing pages, each judged on qualified leads and closed deals.</p>
   </div>
 </section>
 <hr class="rule">
